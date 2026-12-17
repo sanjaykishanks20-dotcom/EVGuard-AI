@@ -1,0 +1,65 @@
+{
+  "experiment": "CNN-only attention-pooling ablation",
+  "seed": 42,
+  "features": 34,
+  "window_size": 10,
+  "architecture": {
+    "conv1": "Conv1D(34,64,kernel_size=3,padding=1)",
+    "conv2": "Conv1D(64,64,kernel_size=3,padding=1)",
+    "pooling": "learned temporal attention pooling",
+    "dropout": 0.3,
+    "classifier": "Linear(64,1)"
+  },
+  "parameters": 19330,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "max_epochs": 100,
+  "patience": 10,
+  "pos_weight": 2.300505,
+  "best_epoch": 57,
+  "best_validation_loss": 0.02655662524391168,
+  "training_time_seconds": 12.799654999999802,
+  "validation": {
+    "loss": 0.02655662524391168,
+    "auc": 1.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        222,
+        0
+      ],
+      [
+        0,
+        36
+      ]
+    ]
+  },
+  "test": {
+    "loss": 3.39045620951303,
+    "threshold": 0.5,
+    "auc": 0.872840113956435,
+    "accuracy": 0.3031640912435614,
+    "precision": 0.18642611683848798,
+    "recall": 1.0,
+    "f1": 0.3142650253439537,
+    "fpr": 0.829246935201401,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        195,
+        947
+      ],
+      [
+        0,
+        217
+      ]
+    ]
+  }
+}

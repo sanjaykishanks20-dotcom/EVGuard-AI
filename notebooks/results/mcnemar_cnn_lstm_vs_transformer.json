@@ -1,0 +1,25 @@
+{
+    "experiment": "Paired McNemar test: CNN-LSTM vs Transformer",
+    "test_samples": 1359,
+    "threshold": 0.5,
+    "cnn_lstm": {
+        "accuracy": 0.15967623252391464,
+        "f1": 0.2753807106598985,
+        "auc": 0.99990315317133
+    },
+    "transformer": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+    },
+    "mcnemar_table": {
+        "both_correct": 217,
+        "cnn_correct_transformer_wrong": 0,
+        "cnn_wrong_transformer_correct": 1142,
+        "both_wrong": 0
+    },
+    "discordant_pairs": 1142,
+    "mcnemar_statistic": 0,
+    "exact_p_value": 0.0,
+    "interpretation": "The exact McNemar test indicates a statistically significant difference in paired classification decisions at threshold 0.50, with all 1,142 discordant cases favoring the Transformer."
+}

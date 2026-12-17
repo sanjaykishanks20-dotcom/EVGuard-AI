@@ -1,0 +1,7 @@
+Protocol,Strategy,Threshold,Validation FPR,Accuracy,Balanced Accuracy,Precision,Recall,F1,ROC-AUC,FPR,FNR,FP,FN
+Original,Fixed 0.5,0.5,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0,0
+Original,Validation Balanced,0.5,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0,0
+Original,Validation FPR <= 5%,0.5,0.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0,0
+Benign_Reversed,Fixed 0.5,0.5,0.0,0.15967623252391464,0.5,0.15967623252391464,1.0,0.2753807106598985,1.0,1.0,0.0,1142,0
+Benign_Reversed,Validation Balanced,0.5,0.0,0.15967623252391464,0.5,0.15967623252391464,1.0,0.2753807106598985,1.0,1.0,0.0,1142,0
+Benign_Reversed,Validation FPR <= 5%,0.5,0.0,0.15967623252391464,0.5,0.15967623252391464,1.0,0.2753807106598985,1.0,1.0,0.0,1142,0

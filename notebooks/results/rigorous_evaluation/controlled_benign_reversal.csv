@@ -1,0 +1,5 @@
+seed,features,parameters,best_epoch,accuracy,precision,recall,f1,roc_auc,fpr,fnr,fp,fn,Experiment,protocol,balanced_accuracy
+42.0,33.0,69185.0,100.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,Original — Fixed Features,,1.0
+42.0,33.0,69185.0,100.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,Original — Fresh Features,Original,1.0
+42.0,33.0,69185.0,100.0,0.15967623252391464,0.15967623252391464,1.0,0.2753807106598985,1.0,1.0,0.0,1142.0,0.0,Reversed — Fixed Features,,0.5
+42.0,33.0,69185.0,100.0,0.15967623252391464,0.15967623252391464,1.0,0.2753807106598985,0.9999999999999999,1.0,0.0,1142.0,0.0,Reversed — Fresh Features,,0.5

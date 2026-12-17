@@ -1,0 +1,4 @@
+Model,Parameters,"Training Time (mean ± std, s)",Latency (ms/window),Throughput (windows/s)
+CNN-LSTM,52545,22.469 ± 0.715,,
+LSTM-only,25665,11.580 ± 0.850,,
+Transformer,69249,53.565 ± 2.395,0.4036,2477.63

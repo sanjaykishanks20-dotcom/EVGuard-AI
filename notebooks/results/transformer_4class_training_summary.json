@@ -1,0 +1,19 @@
+{
+  "model": "Transformer",
+  "task": "4-class classification",
+  "seed": 42,
+  "window_size": 10,
+  "num_features": 96,
+  "num_classes": 4,
+  "parameters": 73412,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 100,
+  "patience": 10,
+  "best_epoch": 2,
+  "best_validation_loss": 0.5858780088878813,
+  "epochs_run": 12,
+  "training_time_seconds": 18.10840040000039,
+  "device": "cpu"
+}

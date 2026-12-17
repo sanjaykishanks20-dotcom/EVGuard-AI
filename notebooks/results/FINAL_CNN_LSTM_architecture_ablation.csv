@@ -1,0 +1,5 @@
+Model,Parameters,Test Accuracy,Test F1,ROC-AUC,FPR,Training Time (s)
+CNN-only (Mean Pooling),19265,0.1597,0.2754,0.9859,1.0,15.4792
+CNN-only (Attention Pooling),19330,0.3032,0.3143,0.8728,0.8292,12.7997
+LSTM-only,25665,0.1737,0.2787,1.0,0.9834,20.4757
+CNN-LSTM,52545,0.1597,0.2754,0.9999,1.0,29.04

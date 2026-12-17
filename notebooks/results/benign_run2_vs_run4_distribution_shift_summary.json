@@ -1,0 +1,14 @@
+{
+  "comparison": "Training benign Run 2 vs held-out benign Run 4",
+  "train_run": 2,
+  "heldout_run": 4,
+  "train_samples": 1151,
+  "heldout_samples": 1151,
+  "features_compared": 96,
+  "ks_significant_count": 64,
+  "ks_significant_percent": 66.66666666666666,
+  "median_ks_statistic": 0.7072111207645526,
+  "maximum_ks_statistic": 1.0,
+  "median_wasserstein_distance": 1732.3171155516945,
+  "note": "Diagnostic comparison only. Held-out Run 4 was not used for training, feature selection, preprocessing, or model selection."
+}

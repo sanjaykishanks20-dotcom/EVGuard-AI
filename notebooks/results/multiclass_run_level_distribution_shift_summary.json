@@ -1,0 +1,12 @@
+{
+  "dataset": "CICEVSE2024 EVSE-B 4-class cleaned dataset",
+  "features_compared": 96,
+  "classes": {
+    "0": "Benign",
+    "1": "DoS",
+    "2": "Reconnaissance",
+    "3": "Cryptojacking"
+  },
+  "run_pair_comparisons": 264,
+  "note": "Run-level distribution-shift analysis is diagnostic only. Results do not modify feature selection, preprocessing, model training, or test evaluation."
+}

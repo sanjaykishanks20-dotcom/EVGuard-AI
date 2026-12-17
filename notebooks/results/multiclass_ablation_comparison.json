@@ -1,0 +1,62 @@
+[
+  {
+    "Model": "Full CNN + Transformer + Attention",
+    "Accuracy": 0.33608673205988643,
+    "Macro Precision": 0.5097159940209268,
+    "Macro Recall": 0.693127962085308,
+    "Macro F1": 0.48661947447389686,
+    "Weighted F1": 0.34364997716612516,
+    "Macro ROC-AUC": 0.7713026669478085,
+    "Weighted ROC-AUC": 0.528420723659254,
+    "Macro PR-AUC": 0.6761236627393323,
+    "Parameters": null,
+    "Inference Time (s)": 0.2051177999965148,
+    "Latency (ms/window)": 0.10589457924445782,
+    "Throughput (windows/s)": 9443.354014292821
+  },
+  {
+    "Model": "Transformer-only",
+    "Accuracy": 0.08363448631905007,
+    "Macro Precision": 0.25711548987411054,
+    "Macro Recall": 0.5,
+    "Macro F1": 0.2638371474188398,
+    "Weighted F1": 0.058274716914361736,
+    "Macro ROC-AUC": 0.8211737983115034,
+    "Weighted ROC-AUC": 0.9192189644350741,
+    "Macro PR-AUC": 0.7075188886797721,
+    "Parameters": null,
+    "Inference Time (s)": 0.2563305999938166,
+    "Latency (ms/window)": 0.1323338151749182,
+    "Throughput (windows/s)": 7556.647548309589
+  },
+  {
+    "Model": "CNN-only",
+    "Accuracy": 0.4104284976768198,
+    "Macro Precision": 0.5108877721943048,
+    "Macro Recall": 0.75,
+    "Macro F1": 0.5208667736757624,
+    "Weighted F1": 0.3858235874675057,
+    "Macro ROC-AUC": 0.6406919773805322,
+    "Weighted ROC-AUC": 0.47902647422123806,
+    "Macro PR-AUC": 0.6087765498259204,
+    "Parameters": 33380,
+    "Inference Time (s)": 0.06813569999940228,
+    "Latency (ms/window)": 0.03517589055209204,
+    "Throughput (windows/s)": 28428.562413198844
+  },
+  {
+    "Model": "CNN + Transformer (No Attention)",
+    "Accuracy": 0.40578213732576146,
+    "Macro Precision": 0.5108063175394846,
+    "Macro Recall": 0.7464454976303317,
+    "Macro F1": 0.518927155340452,
+    "Weighted F1": 0.3834677045824511,
+    "Macro ROC-AUC": 0.856628858796026,
+    "Weighted ROC-AUC": 0.6621941128015858,
+    "Macro PR-AUC": 0.8861460613807944,
+    "Parameters": 100324,
+    "Inference Time (s)": 0.12067699999897741,
+    "Latency (ms/window)": 0.062300980897768414,
+    "Throughput (windows/s)": 16051.111645271376
+  }
+]

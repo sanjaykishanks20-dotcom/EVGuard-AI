@@ -1,0 +1,5 @@
+class,precision,recall,f1,support
+Benign,0.0,0.0,0.0,1142
+DoS,1.0,1.0,1.0,110
+Reconnaissance,0.028461959496442254,1.0,0.05534858967535923,52
+Cryptojacking,0.0,0.0,0.0,633

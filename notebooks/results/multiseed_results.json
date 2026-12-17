@@ -1,0 +1,692 @@
+[
+  {
+    "model": "CNN-LSTM",
+    "seed": 42,
+    "parameters": 52545,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0012795145879680103,
+    "training_time_seconds": 23.359096099999988,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.16188373804267844,
+      "precision": 0.16002949852507375,
+      "recall": 1.0,
+      "f1": 0.27590591226954864,
+      "fpr": 0.9973730297723292,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          3,
+          1139
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "CNN-LSTM",
+    "seed": 123,
+    "parameters": 52545,
+    "best_epoch": 99,
+    "best_validation_loss": 0.0009501163122179203,
+    "training_time_seconds": 22.220442800000455,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 0.9999999999999999,
+      "accuracy": 0.16114790286975716,
+      "precision": 0.15991156963890935,
+      "recall": 1.0,
+      "f1": 0.27573062261753495,
+      "fpr": 0.9982486865148862,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          2,
+          1140
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "CNN-LSTM",
+    "seed": 2024,
+    "parameters": 52545,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0011055827855544036,
+    "training_time_seconds": 22.984286199999588,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 0.9999717530083047,
+      "accuracy": 0.15967623252391464,
+      "precision": 0.15967623252391464,
+      "recall": 1.0,
+      "f1": 0.2753807106598985,
+      "fpr": 1.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          0,
+          1142
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "CNN-LSTM",
+    "seed": 7,
+    "parameters": 52545,
+    "best_epoch": 99,
+    "best_validation_loss": 0.001027740155483863,
+    "training_time_seconds": 22.249311800000214,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.15967623252391464,
+      "precision": 0.15967623252391464,
+      "recall": 1.0,
+      "f1": 0.2753807106598985,
+      "fpr": 1.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          0,
+          1142
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "CNN-LSTM",
+    "seed": 99,
+    "parameters": 52545,
+    "best_epoch": 100,
+    "best_validation_loss": 0.001048694086773682,
+    "training_time_seconds": 21.532459400000334,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 0.9999999999999999,
+      "accuracy": 0.16335540838852097,
+      "precision": 0.1602658788774003,
+      "recall": 1.0,
+      "f1": 0.27625716104392106,
+      "fpr": 0.9956217162872154,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          5,
+          1137
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "Transformer",
+    "seed": 42,
+    "parameters": 69249,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0008063039899435501,
+    "training_time_seconds": 52.488164499999584,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          1142,
+          0
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "Transformer",
+    "seed": 123,
+    "parameters": 69249,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0005679816303615884,
+    "training_time_seconds": 57.53781069999968,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.9948491537895512,
+      "precision": 0.96875,
+      "recall": 1.0,
+      "f1": 0.9841269841269841,
+      "fpr": 0.006129597197898424,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          1135,
+          7
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "Transformer",
+    "seed": 2024,
+    "parameters": 69249,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0007346230170999964,
+    "training_time_seconds": 53.22116359999927,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          1142,
+          0
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "Transformer",
+    "seed": 7,
+    "parameters": 69249,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0006907797940147593,
+    "training_time_seconds": 51.1440249999996,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          1142,
+          0
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "Transformer",
+    "seed": 99,
+    "parameters": 69249,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0008055162011436367,
+    "training_time_seconds": 53.43201070000032,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          1142,
+          0
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "LSTM-only",
+    "seed": 42,
+    "parameters": 25665,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0032272531629301783,
+    "training_time_seconds": 12.902512700000443,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.17365710080941868,
+      "precision": 0.1619402985074627,
+      "recall": 1.0,
+      "f1": 0.27874116891457934,
+      "fpr": 0.9833625218914186,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          19,
+          1123
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "LSTM-only",
+    "seed": 123,
+    "parameters": 25665,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0026892538637269376,
+    "training_time_seconds": 11.949016200000187,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.2420897718910964,
+      "precision": 0.1740176423416199,
+      "recall": 1.0,
+      "f1": 0.296448087431694,
+      "fpr": 0.9019264448336253,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          112,
+          1030
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "LSTM-only",
+    "seed": 2024,
+    "parameters": 25665,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0032214353099292103,
+    "training_time_seconds": 11.194081199999346,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.16188373804267844,
+      "precision": 0.16002949852507375,
+      "recall": 1.0,
+      "f1": 0.27590591226954864,
+      "fpr": 0.9973730297723292,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          3,
+          1139
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "LSTM-only",
+    "seed": 7,
+    "parameters": 25665,
+    "best_epoch": 100,
+    "best_validation_loss": 0.0032643904230853383,
+    "training_time_seconds": 10.917607899999894,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.16556291390728478,
+      "precision": 0.16062176165803108,
+      "recall": 1.0,
+      "f1": 0.2767857142857143,
+      "fpr": 0.9929947460595446,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          8,
+          1134
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  },
+  {
+    "model": "LSTM-only",
+    "seed": 99,
+    "parameters": 25665,
+    "best_epoch": 100,
+    "best_validation_loss": 0.00250876378340199,
+    "training_time_seconds": 10.936285599999792,
+    "validation": {
+      "auc": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          222,
+          0
+        ],
+        [
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "auc": 1.0,
+      "accuracy": 0.2671081677704194,
+      "precision": 0.17889530090684255,
+      "recall": 1.0,
+      "f1": 0.3034965034965035,
+      "fpr": 0.87215411558669,
+      "fnr": 0.0,
+      "confusion_matrix": [
+        [
+          146,
+          996
+        ],
+        [
+          0,
+          217
+        ]
+      ]
+    }
+  }
+]

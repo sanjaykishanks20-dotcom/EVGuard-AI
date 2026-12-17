@@ -1,0 +1,62 @@
+{
+  "model": "CNN-Transformer-Temporal-Attention-MLP",
+  "task": "4-class classification",
+  "classes": [
+    "Benign",
+    "DoS",
+    "Reconnaissance",
+    "Cryptojacking"
+  ],
+  "seed": 42,
+  "window_size": 10,
+  "num_features": 96,
+  "parameters": 102437,
+  "best_epoch": 3,
+  "best_validation_loss": 0.65065001533145,
+  "test_samples": 1937,
+  "accuracy": 0.33608673205988643,
+  "macro_precision": 0.5097159940209268,
+  "macro_recall": 0.693127962085308,
+  "macro_f1": 0.48661947447389686,
+  "weighted_precision": 0.3846261883099395,
+  "weighted_recall": 0.33608673205988643,
+  "weighted_f1": 0.34364997716612516,
+  "macro_roc_auc": 0.7713026669478085,
+  "weighted_roc_auc": 0.528420723659254,
+  "macro_pr_auc": 0.6761236627393323,
+  "per_class_pr_auc": {
+    "Benign": 0.4247635122042054,
+    "DoS": 0.9999999999999999,
+    "Reconnaissance": 0.2797311387531238,
+    "Cryptojacking": 1.0
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      1142,
+      0
+    ],
+    [
+      0,
+      110,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      52,
+      0
+    ],
+    [
+      0,
+      0,
+      144,
+      489
+    ]
+  ],
+  "inference_time_seconds": 0.2051177999965148,
+  "latency_ms_per_window": 0.10589457924445782,
+  "throughput_windows_per_second": 9443.354014292821
+}

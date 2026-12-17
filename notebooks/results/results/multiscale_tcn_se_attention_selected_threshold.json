@@ -1,0 +1,9 @@
+{
+  "selection_split": "validation",
+  "selection_metric": "F1",
+  "selected_threshold": 0.09999999999999999,
+  "validation_f1": 1.0,
+  "validation_accuracy": 1.0,
+  "validation_precision": 1.0,
+  "validation_recall": 1.0
+}

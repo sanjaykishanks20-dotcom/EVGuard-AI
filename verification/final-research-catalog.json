@@ -1,0 +1,383 @@
+{
+  "catalog": {
+    "artifacts": [
+      {
+        "id": "benchmarks",
+        "category": "benchmark",
+        "title": "Eight-model benchmark",
+        "expected_path": "paper_benchmark/final_paper_model_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/paper_benchmark/final_paper_model_comparison.csv",
+        "sha256": "19b247965e4be7aa92e1d5701f61eff743a9152da2bfa874286d70e0fca04d62",
+        "row_count": 24
+      },
+      {
+        "id": "seeds",
+        "category": "rigor",
+        "title": "Five-seed stability \u00b7 fixed 33",
+        "expected_path": "rigorous_evaluation/original_fixed33_multiseed_metrics.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/original_fixed33_multiseed_metrics.csv",
+        "sha256": "a27fc36ea627fbc1d7ffdaf9f9389e9745db855b828bfd73a65bb50641796396",
+        "row_count": 5
+      },
+      {
+        "id": "grouped-fixed",
+        "category": "rigor",
+        "title": "Alternative grouped splits \u00b7 fixed 33",
+        "expected_path": "rigorous_evaluation/grouped_fixed33_results.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/grouped_fixed33_results.csv",
+        "sha256": "3304e79ea390ae292a494737b6588c29034e6ba2298d67c2ec75de345fb1db83",
+        "row_count": 2
+      },
+      {
+        "id": "grouped-fresh",
+        "category": "rigor",
+        "title": "Fresh feature selection per split",
+        "expected_path": "rigorous_evaluation/fresh33_grouped_results.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/fresh33_grouped_results.csv",
+        "sha256": "b0cbb032c7b33b0aae02d9183ebc02d192253195e043f9dbcf5fa9e7b91a96b6",
+        "row_count": 3
+      },
+      {
+        "id": "grouped-models",
+        "category": "rigor",
+        "title": "Grouped model comparison \u00b7 fresh features",
+        "expected_path": "rigorous_evaluation/grouped_all_models_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/grouped_all_models_comparison.csv",
+        "sha256": "0784100dc4cccffa3196d060d44d353c302381597ae9d3da96f8bedf1d20c3d0",
+        "row_count": 12
+      },
+      {
+        "id": "reversal",
+        "category": "rigor",
+        "title": "Controlled benign-run reversal",
+        "expected_path": "rigorous_evaluation/controlled_benign_reversal.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/controlled_benign_reversal.csv",
+        "sha256": "8820e9df1b71683a2af62b00628af364e593faa53d56e36636651f1e40e03c3f",
+        "row_count": 4
+      },
+      {
+        "id": "ablation",
+        "category": "rigor",
+        "title": "Feature and temporal ablation",
+        "expected_path": "rigorous_evaluation/feature_temporal_ablation.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/feature_temporal_ablation.csv",
+        "sha256": "e826c0ac00cef7cd7ba3e5400580cb02af64ffe6c950c8747e28762e1002513c",
+        "row_count": 4
+      },
+      {
+        "id": "protocols",
+        "category": "protocols",
+        "title": "Evaluation protocol comparison",
+        "expected_path": "rigorous_evaluation/binary_evaluation_protocol_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/binary_evaluation_protocol_comparison.csv",
+        "sha256": "06782951150a2310b52b13ef9478f081e9e5fc0dc55b5900e1b9147a59f56107",
+        "row_count": 4
+      },
+      {
+        "id": "paper-ml",
+        "category": "papers",
+        "title": "Literature-derived ML \u00b7 our experiments",
+        "expected_path": "paper_benchmark/published_ml_baselines.csv",
+        "status": "available",
+        "source": "notebooks/results/paper_benchmark/published_ml_baselines.csv",
+        "sha256": "b6433edd7fae6445f61c936e9d6a1f17244cbb6788c1b0858fb9d3e3b3943f6c",
+        "row_count": 9
+      },
+      {
+        "id": "paper-complete",
+        "category": "papers",
+        "title": "ML and Transformer comparison",
+        "expected_path": "paper_benchmark/complete_model_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/paper_benchmark/complete_model_comparison.csv",
+        "sha256": "108c643d06c5cc0a8ddfdda51f822aa61499a0d3e72a5bfb8a62252f2d352de3",
+        "row_count": 21
+      },
+      {
+        "id": "datcn",
+        "category": "papers",
+        "title": "Centralized DA-TCN \u00b7 our adaptation",
+        "expected_path": "paper_benchmark/datcn_strict_results.csv",
+        "status": "available",
+        "source": "notebooks/results/paper_benchmark/datcn_strict_results.csv",
+        "sha256": "aa61b100b042c7756df0b2d9b0cfb850127ce6810c79a167afd209e6f318a73e",
+        "row_count": 3
+      },
+      {
+        "id": "subtypes",
+        "category": "subtypes",
+        "title": "Seven excluded subtypes \u00b7 two benign directions",
+        "expected_path": "rigorous_evaluation/unseen_subtype_results.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/unseen_subtype_results.csv",
+        "sha256": "9a6815c49b97e2e7b3c16009e86e870739d00da5d6f794ba47d173e773b9eb27",
+        "row_count": 14
+      },
+      {
+        "id": "transfer",
+        "category": "cross",
+        "title": "Bidirectional transfer \u00b7 LR / RF",
+        "expected_path": "cross_dataset/cross_dataset_transfer_results.csv",
+        "status": "available",
+        "source": "notebooks/results/cross_dataset/cross_dataset_transfer_results.csv",
+        "sha256": "94d83d3bbc345fbac02662e7c77b3e027718e7cd72b2503dc5de6a6f1a194ddb",
+        "row_count": 12
+      },
+      {
+        "id": "combined",
+        "category": "cross",
+        "title": "Combined training \u00b7 LR / RF",
+        "expected_path": "cross_dataset/combined_dataset_training_results.csv",
+        "status": "available",
+        "source": "notebooks/results/cross_dataset/combined_dataset_training_results.csv",
+        "sha256": "dc2292b6f16fd4d86f453c99ac0e08fe73475db508682eae0a0188f8ff6d4159",
+        "row_count": 16
+      },
+      {
+        "id": "feature-transformer",
+        "category": "cross",
+        "title": "Row-level Feature Transformer",
+        "expected_path": "cross_dataset/cross_dataset_transformer_results.csv",
+        "status": "available",
+        "source": "notebooks/results/cross_dataset/cross_dataset_transformer_results.csv",
+        "sha256": "73fbb8409bb89c3b6e52f675db3cecd08bbf9da136f6d5265050680feea72a1e",
+        "row_count": 12
+      },
+      {
+        "id": "temporal-final",
+        "category": "improvement",
+        "title": "Six temporal representations \u00b7 both directions",
+        "expected_path": "rigorous_evaluation/FINAL_temporal_experiments.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/FINAL_temporal_experiments.csv",
+        "sha256": "66617d7a91435b2b07f395c3960211c6b5341e8bbad3537355c0db5eb793471f",
+        "row_count": 12
+      },
+      {
+        "id": "temporal-summary",
+        "category": "improvement",
+        "title": "Mean and worst-direction balanced accuracy",
+        "expected_path": "rigorous_evaluation/FINAL_temporal_summary.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/FINAL_temporal_summary.csv",
+        "sha256": "78167d8359709dc2cb566d64876312ebc02ba0a704aee2b0199ac77f8c53131a",
+        "row_count": 6
+      },
+      {
+        "id": "temporal-improved",
+        "category": "improvement",
+        "title": "Raw, relative and hybrid experiments",
+        "expected_path": "rigorous_evaluation/improved_temporal_transformer.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/improved_temporal_transformer.csv",
+        "sha256": "7679db15f049a3476b04bc6250f365f312ee18898ea83cec09d84352cf987a0f",
+        "row_count": 8
+      },
+      {
+        "id": "temporal-window",
+        "category": "improvement",
+        "title": "Window-centered experiments",
+        "expected_path": "rigorous_evaluation/window_relative_transformer.csv",
+        "status": "available",
+        "source": "notebooks/results/rigorous_evaluation/window_relative_transformer.csv",
+        "sha256": "483a920604bf5d45998e64ec1166da32b1f6eecd1f40b64f896ecec2903f54fd",
+        "row_count": 4
+      },
+      {
+        "id": "nb09-binary",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 historical binary comparison",
+        "expected_path": "final_binary_model_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/final_binary_model_comparison.csv",
+        "sha256": "e310e4766f831547a84a299b15a805dbf67c8142e534051ca103ad1a66d3d309",
+        "row_count": 3
+      },
+      {
+        "id": "nb09-ablation",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 architecture ablation",
+        "expected_path": "FINAL_CNN_LSTM_architecture_ablation.csv",
+        "status": "available",
+        "source": "notebooks/results/FINAL_CNN_LSTM_architecture_ablation.csv",
+        "sha256": "68ca658918e475ec3d20e8e4d6019b0d408e4f80888f267ca043a33981f30afc",
+        "row_count": 4
+      },
+      {
+        "id": "nb09-seeds",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 historical multiseed summary",
+        "expected_path": "FINAL_binary_multiseed_summary.csv",
+        "status": "available",
+        "source": "notebooks/results/FINAL_binary_multiseed_summary.csv",
+        "sha256": "8fae1798e877df4e42a3f1587e409b7bd2858f1a60f4c79154d77c67db62597a",
+        "row_count": 3
+      },
+      {
+        "id": "nb09-mcnemar",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 McNemar test",
+        "expected_path": "FINAL_mcnemar_cnn_lstm_vs_transformer.csv",
+        "status": "available",
+        "source": "notebooks/results/FINAL_mcnemar_cnn_lstm_vs_transformer.csv",
+        "sha256": "cd6ab058aa27e268f4c8734ea7773aad42377a0f13a9c14800b83c499b51a7bf",
+        "row_count": 1
+      },
+      {
+        "id": "nb09-complexity",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 deployment complexity",
+        "expected_path": "FINAL_comparable_deployment_complexity.csv",
+        "status": "available",
+        "source": "notebooks/results/FINAL_comparable_deployment_complexity.csv",
+        "sha256": "0475423edfecddf080e6391b04ca757be218dc9b86f8c13d080a5b0dad103f2e",
+        "row_count": 3
+      },
+      {
+        "id": "nb09-strict",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 frozen binary reference",
+        "expected_path": "results/transformer_33_strict_FINAL_test_results.json",
+        "status": "available",
+        "source": "notebooks/results/results/transformer_33_strict_FINAL_test_results.json",
+        "sha256": "6309779b6756564102bd8194ebdd8ba498f4bf0e2909f6e83adf1c8a3915165a",
+        "row_count": 1
+      },
+      {
+        "id": "nb09-tcn",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 TCN reference",
+        "expected_path": "results/multiscale_tcn_se_attention_FINAL_test_results.json",
+        "status": "available",
+        "source": "notebooks/results/results/multiscale_tcn_se_attention_FINAL_test_results.json",
+        "sha256": "c414e1d4b79d8a01be223b92f00cfee3cf00f6ac6571cda526b9fc755f277934",
+        "row_count": 1
+      },
+      {
+        "id": "nb09-multiclass",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 multiclass architectures",
+        "expected_path": "multiclass_ablation_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/multiclass_ablation_comparison.csv",
+        "sha256": "b97585890ee880615fe936047e8c399bebb36f3e2836316ba73ad0a0f9b311c1",
+        "row_count": 4
+      },
+      {
+        "id": "nb09-xgboost",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 multiclass XGBoost",
+        "expected_path": "xgboost_4class_summary.csv",
+        "status": "available",
+        "source": "notebooks/results/xgboost_4class_summary.csv",
+        "sha256": "1d2c8e71f5cdc0b80e71e2931a90fce489021cf56d3496fa5bc87ef0b4256550",
+        "row_count": 1
+      },
+      {
+        "id": "nb09-protocols",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 multiclass protocols",
+        "expected_path": "multiclass_80_20/FINAL_multiclass_protocol_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/multiclass_80_20/FINAL_multiclass_protocol_comparison.csv",
+        "sha256": "ded4ac319dec5c0e31e819dc4b06d5879544686fe9fe275b2ca3f847bf7caef9",
+        "row_count": 2
+      },
+      {
+        "id": "nb09-shift",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 multiclass run shift",
+        "expected_path": "multiclass_run_level_distribution_shift_summary.csv",
+        "status": "available",
+        "source": "notebooks/results/multiclass_run_level_distribution_shift_summary.csv",
+        "sha256": "3a741f26bab9af7c649896734b43908774681d0f74352c8362e05d86807d73b1",
+        "row_count": 4
+      },
+      {
+        "id": "nb09-features",
+        "category": "archive",
+        "title": "Notebook 09 \u00b7 robust feature comparison",
+        "expected_path": "robust_feature_test_comparison.csv",
+        "status": "available",
+        "source": "notebooks/results/robust_feature_test_comparison.csv",
+        "sha256": "18caed6381a47371c17019d9d418f39ff8b2678bd48e3766dbbae90aebb81262",
+        "row_count": 3
+      }
+    ],
+    "offline_only": true,
+    "published_metrics_available": false,
+    "notes": [
+      "All registered benchmark metrics are our saved experiments, including published_ml_baselines.csv; no independently sourced published numeric results were supplied.",
+      "Notebook 08 explainability and robustness remain scoped to the frozen original 33-feature checkpoint."
+    ]
+  },
+  "datasets": {
+    "datasets": [
+      {
+        "dataset": "CICEVSE2024",
+        "status": "available",
+        "source": "notebooks/results/cross_dataset/harmonized_2024.csv",
+        "rows": 3167,
+        "labels": {
+          "0": 2302,
+          "1": 865
+        },
+        "columns": [
+          "context-switches",
+          "cpu-migrations",
+          "instructions",
+          "cycles",
+          "L1-dcache-load-misses",
+          "dTLB-load-misses",
+          "cache-misses",
+          "IPC",
+          "context_switch_density",
+          "migration_density",
+          "L1_MPKI",
+          "dTLB_MPKI",
+          "cache_MPKI",
+          "label",
+          "dataset",
+          "run_id"
+        ],
+        "acquisition_runs": 16
+      },
+      {
+        "dataset": "CICEV2025",
+        "status": "available",
+        "source": "notebooks/results/cross_dataset/harmonized_2025.csv",
+        "rows": 4420,
+        "labels": {
+          "1": 3940,
+          "0": 480
+        },
+        "columns": [
+          "context-switches",
+          "cpu-migrations",
+          "instructions",
+          "cycles",
+          "L1-dcache-load-misses",
+          "dTLB-load-misses",
+          "cache-misses",
+          "IPC",
+          "context_switch_density",
+          "migration_density",
+          "L1_MPKI",
+          "dTLB_MPKI",
+          "cache_MPKI",
+          "label",
+          "dataset"
+        ],
+        "acquisition_runs": null
+      }
+    ]
+  }
+}

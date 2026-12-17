@@ -1,0 +1,176 @@
+{
+    "experiment": "34-feature CNN-LSTM",
+    "timestamp": "2026-09-08T22:38:51.921933",
+    "num_features": 34,
+    "window_size": 10,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "patience": 10,
+    "pos_weight": 2.3005050505050506,
+    "threshold_validation": 0.5049750208854675,
+    "train_windows": 1307,
+    "validation_windows": 258,
+    "test_windows": 1359,
+    "train_runs": [
+        2,
+        14,
+        15,
+        17,
+        19,
+        20,
+        23,
+        25,
+        26,
+        29,
+        37
+    ],
+    "test_runs": [
+        4,
+        6,
+        7,
+        10,
+        12
+    ],
+    "parameters": 52545,
+    "validation": {
+        "auc": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion_matrix": [
+            [
+                222,
+                0
+            ],
+            [
+                0,
+                36
+            ]
+        ]
+    },
+    "test_threshold_050": {
+        "auc": 0.99990315317133,
+        "threshold": 0.5,
+        "accuracy": 0.15967623252391464,
+        "precision": 0.15967623252391464,
+        "recall": 1.0,
+        "f1": 0.2753807106598985,
+        "fpr": 1.0,
+        "fnr": 0.0,
+        "confusion_matrix": [
+            [
+                0,
+                1142
+            ],
+            [
+                0,
+                217
+            ]
+        ]
+    },
+    "test_validation_locked_threshold": {
+        "auc": 0.99990315317133,
+        "threshold": 0.5049750208854675,
+        "accuracy": 0.15967623252391464,
+        "precision": 0.15967623252391464,
+        "recall": 1.0,
+        "f1": 0.2753807106598985,
+        "fpr": 1.0,
+        "fnr": 0.0,
+        "confusion_matrix": [
+            [
+                0,
+                1142
+            ],
+            [
+                0,
+                217
+            ]
+        ]
+    },
+    "run_level": {
+        "accuracy": 0.8,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8888888888888888,
+        "confusion_matrix": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                4
+            ]
+        ],
+        "summary": [
+            {
+                "run_id": 4,
+                "windows": 1142,
+                "actual_label": 0,
+                "mean_probability": 0.9980053901672363,
+                "median_probability": 0.9979289174079895,
+                "min_probability": 0.9953364729881287,
+                "max_probability": 0.9988110065460205,
+                "predicted_dos": 1142,
+                "dos_prediction_fraction": 1.0,
+                "run_prediction": 1
+            },
+            {
+                "run_id": 6,
+                "windows": 58,
+                "actual_label": 1,
+                "mean_probability": 0.9989444017410278,
+                "median_probability": 0.9989534616470337,
+                "min_probability": 0.9987673759460449,
+                "max_probability": 0.9989700317382812,
+                "predicted_dos": 58,
+                "dos_prediction_fraction": 1.0,
+                "run_prediction": 1
+            },
+            {
+                "run_id": 7,
+                "windows": 52,
+                "actual_label": 1,
+                "mean_probability": 0.9989374876022339,
+                "median_probability": 0.9989509582519531,
+                "min_probability": 0.9988571405410767,
+                "max_probability": 0.9989724159240723,
+                "predicted_dos": 52,
+                "dos_prediction_fraction": 1.0,
+                "run_prediction": 1
+            },
+            {
+                "run_id": 10,
+                "windows": 53,
+                "actual_label": 1,
+                "mean_probability": 0.9989412426948547,
+                "median_probability": 0.998945415019989,
+                "min_probability": 0.9988864064216614,
+                "max_probability": 0.9989731311798096,
+                "predicted_dos": 53,
+                "dos_prediction_fraction": 1.0,
+                "run_prediction": 1
+            },
+            {
+                "run_id": 12,
+                "windows": 54,
+                "actual_label": 1,
+                "mean_probability": 0.998938798904419,
+                "median_probability": 0.9989486932754517,
+                "min_probability": 0.998770534992218,
+                "max_probability": 0.9989722967147827,
+                "predicted_dos": 54,
+                "dos_prediction_fraction": 1.0,
+                "run_prediction": 1
+            }
+        ]
+    },
+    "interpretation": {
+        "validation": "Perfect separation at approximately 0.50 threshold.",
+        "test": "Near-perfect ranking discrimination but catastrophic threshold transfer.",
+        "primary_issue": "Cross-run distribution/calibration shift.",
+        "held_out_benign_run": 4
+    }
+}

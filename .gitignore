@@ -1,0 +1,49 @@
+# Local environments and generated caches
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+node_modules/
+.next/
+.npm-cache/
+*.tsbuildinfo
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.vscode/
+
+# Dataset redistribution requires a separate license/provenance review.
+# Keep saved research metrics and notebooks under notebooks/results tracked.
+/data/
+/notebooks/data/
+*.zip
+*.lnk
+
+# Machine-local verification manifests contain absolute paths.
+integrity-before.json
+integrity-after.json
+verification/final-research-before.json
+verification/final-research-health.json
+
+# Research checkpoints are local evidence, not needed by the application.
+# Explicitly retain only the two runtime checkpoints for redistribution review.
+*.pt
+*.pth
+*.ckpt
+!notebooks/results/results/transformer_33_strict_best.pt
+!notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_transformer.pt
+# Harmonized row-level data is still a dataset, even beneath results/.
+notebooks/results/cross_dataset/harmonized_*.csv
+# Private key / credential files and local verification manifests
+*.pem
+*.key
+credentials*.json
+service-account*.json
+verification/*-before.json

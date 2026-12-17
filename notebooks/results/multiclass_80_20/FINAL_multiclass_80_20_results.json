@@ -1,0 +1,23 @@
+{
+  "protocol": "within_run_chronological_60_20_20",
+  "interpretation": "within-run 80/20 benchmark",
+  "seed": 42,
+  "num_features": 96,
+  "window_size": 10,
+  "stride": 1,
+  "model": "MulticlassTemporalTransformer",
+  "parameters": 73412,
+  "best_epoch": 4,
+  "best_validation_loss": 0.20158798266679812,
+  "training_seconds": 20.18407660000048,
+  "test_windows": 916,
+  "accuracy": 0.9847161572052402,
+  "macro_precision": 0.9655975896165259,
+  "macro_recall": 0.9501347708894878,
+  "macro_f1": 0.957139695568293,
+  "weighted_f1": 0.9843718389711891,
+  "macro_roc_auc": 0.994946384338321,
+  "inference_seconds": 0.043505799998456496,
+  "latency_ms_per_window": 0.04749541484547652,
+  "throughput_windows_per_sec": 21054.663976584685
+}

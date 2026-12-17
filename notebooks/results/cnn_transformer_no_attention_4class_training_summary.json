@@ -1,0 +1,18 @@
+{
+  "model": "CNN + Transformer without temporal attention",
+  "seed": 42,
+  "num_features": 96,
+  "window_size": 10,
+  "num_classes": 4,
+  "parameter_count": 100324,
+  "best_epoch": 5,
+  "best_validation_loss": 0.4474650019691104,
+  "epochs_trained": 15,
+  "training_time_seconds": 33.30894979998993,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "patience": 10,
+  "checkpoint": "results\\cnn_transformer_no_attention_4class_best.pt",
+  "history_file": "results\\cnn_transformer_no_attention_4class_training_history.csv"
+}

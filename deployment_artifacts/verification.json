@@ -1,0 +1,10 @@
+{
+    "pipeline_verified": true,
+    "test_windows": 1359,
+    "saved_prediction_match": true,
+    "maximum_probability_difference": 0.0,
+    "mean_probability_difference": 0.0,
+    "test_accuracy": 1.0,
+    "benign_mean_probability": 0.0017351119313389063,
+    "dos_mean_probability": 0.9992201924324036
+}

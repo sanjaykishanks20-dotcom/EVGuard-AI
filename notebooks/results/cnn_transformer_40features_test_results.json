@@ -1,0 +1,44 @@
+{
+  "feature_count": 40,
+  "parameters": 96740,
+  "test_samples": 1937,
+  "accuracy": 0.1874032008260196,
+  "macro_precision": 0.5079950799507995,
+  "macro_recall": 0.5793838862559242,
+  "macro_f1": 0.38599823359429264,
+  "weighted_precision": 0.38444139216818085,
+  "weighted_recall": 0.1874032008260196,
+  "weighted_f1": 0.21597211786259324,
+  "macro_roc_auc": 0.9825635156926406,
+  "weighted_roc_auc": 0.9602289013316737,
+  "macro_pr_auc": 0.9414086773260841,
+  "inference_time_seconds": 0.15732530000968836,
+  "latency_ms_per_window": 0.08122111513148599,
+  "throughput_windows_per_second": 12312.069323120415,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      1142,
+      0
+    ],
+    [
+      0,
+      110,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      52,
+      0
+    ],
+    [
+      0,
+      0,
+      432,
+      201
+    ]
+  ]
+}

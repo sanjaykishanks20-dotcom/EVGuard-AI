@@ -1,0 +1,25 @@
+{
+  "model": "CNN-Transformer-Temporal-Attention-MLP",
+  "seed": 42,
+  "window_size": 10,
+  "num_features": 96,
+  "num_classes": 4,
+  "total_parameters": 102437,
+  "trainable_parameters": 102437,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "max_epochs": 100,
+  "patience": 10,
+  "best_epoch": 3,
+  "best_validation_loss": 0.65065001533145,
+  "epochs_run": 13,
+  "training_time_seconds": 29.738384600001154,
+  "device": "cpu",
+  "class_weights": [
+    0.7839316987740805,
+    1.921137339055794,
+    1.0773164861612514,
+    0.7839316987740805
+  ]
+}

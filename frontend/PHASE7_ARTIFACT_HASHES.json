@@ -1,0 +1,1002 @@
+{
+  "release": "EVGuard AI v1",
+  "scope": "Protected model, preprocessing, scientific evidence and data; not generated build outputs",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "backend/app/inference/__init__.py",
+      "sha256": "0048420e2b85b1d68f346198d595d9e8ede93178044901224b288b6e63b593b0",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/inference/artifacts.py",
+      "sha256": "2b64cf9dfe406c41ace00e8ac1fa0137a90c543ca52f346c175ca0e30852711c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/inference/detector.py",
+      "sha256": "198c5af36ff6aef328abd628a9eb1e1a5505137a5329e2c95576fbcafc6f0aa6",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/inference/model.py",
+      "sha256": "dc37d13b81ca6e2a337486414a5477e1ffb2d41e9cad2df173ade8d16e3daabd",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/inference/preprocessing.py",
+      "sha256": "c00f6dd987aa66a48b1af2f07693cc64bc6959ef7ef1cf33e1e6544103a0b91a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/research/multiclass_inference.py",
+      "sha256": "bbb42b6657304eb6f0f084d77940e54afb68355e86b5aa0fbd4450baff7c777b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/research/multiclass_model.py",
+      "sha256": "e0e2e8e02a9272ff5c3f79913ba3b4207e60500521cedf7f2dbaff7ddc770220",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/research/multiclass_preprocessing.py",
+      "sha256": "0067abcee1b00fcfd1af6c9096952a3dac47e3939db5d8e96e98699cf441418a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/research/multiclass_verification.py",
+      "sha256": "d9824f7c31d3214e9d2c0d4955835154c17e773a78b722013bd063ab744f501b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "backend/app/research/occlusion.py",
+      "sha256": "60640624615da947783d4753c80d2e5c037cfca2118f3002757ceeb6c2882ee6",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/binary_dos_benign_raw_clean.csv",
+      "sha256": "7c7774275349cd5b57b78181dbb927c11629119a22ec5cc87d4506af7315ad47",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/binary_dos_benign_with_runs.csv",
+      "sha256": "06ef5345bb680d8486c7aa9f1b287deed453fa622d2b6827c551d046ab5c3026",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_4class_raw_clean.csv",
+      "sha256": "bff5d07e19a406f2da986c23a618322d385ece5a34d9ec53bb044c10f10ddc9e",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_4class_test_raw.csv",
+      "sha256": "9bdbd85ba9e685653a6af29114b1bd2e28981544adcbe676717c02ca14c2626a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_4class_train_raw.csv",
+      "sha256": "51bc10d114cc6a3afd373a0e1891c270eff885d469200892d33cdeb00a2c3700",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_4class_val_raw.csv",
+      "sha256": "ce1a242a0a93f19c2ac9fd603fe02bf8147d36fab8dfe60f7ad01cdbe4dc8ff6",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/X_test_4class_preprocessed.npy",
+      "sha256": "74dc0c5a499013855ef0e03375ab78c75a420d7a1f7694e1f3ecbc7325c9512b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/X_train_4class_preprocessed.npy",
+      "sha256": "b062eb6408fe9d739f2bb602bc806fc1f3cfd9caa6e07a4277529439f1b1bb84",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/X_val_4class_preprocessed.npy",
+      "sha256": "fd537f5721ea8bdc65430d193491ebdeb746064e4bdb42a66ea2d937b344c5a0",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/multiclass_4class_features.csv",
+      "sha256": "9331c4455e843b75cdd5ab6b3249bd132fdec139270ddd6dcbbf6b7117eb392b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/multiclass_4class_preprocessing_stats.csv",
+      "sha256": "d986e7368a8e62aec896abe00fb745dbddfc3c8a4e16b81755ed30686d6a799b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_20features/X_test.npy",
+      "sha256": "045dd0e75171b319fafaec4717ca44e6458581f74fa8a6b04a5e940f48293e51",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_20features/X_train.npy",
+      "sha256": "084c73aeb1bdb5d259cfec7153b8a983bbd4bb87bf288c8501679d1a5c1ec10e",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_20features/X_val.npy",
+      "sha256": "c461a0f01b57038307f8104126ee58cca31b7cdd6de32caa262c8e76ac8c0cbf",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_30features/X_test.npy",
+      "sha256": "11335132195402357450c03a82eaf13c808d168314da3de369fcc61a88a2b5e7",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_30features/X_train.npy",
+      "sha256": "74e61158f929b36d31edf0805f7644d7f3a8d5357d93078ee05603317d8a76d9",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_30features/X_val.npy",
+      "sha256": "8ac95e56f604812e34d0047d302c8f1f9536753db59923fd74090fcbd7142305",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_40features/X_test.npy",
+      "sha256": "ce66c1e284640a6885b5cd3b7d37c2d6ae811ded10e85777c1eb536d09eb5a07",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_40features/X_train.npy",
+      "sha256": "c8100d08a68475187590ff1fb9d13a3947f0e78b152147559c2fd3ea2eaad5ea",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/reduced_40features/X_val.npy",
+      "sha256": "24c6d697a75feda84d0831c3d58058dadcc4b07975f3f6d3b6a2106fc04d60b9",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/y_test_4class.npy",
+      "sha256": "7f0b41c3ee58b5d0e11bcbb9a4a0af949aaf15f336955b2df0c0d6ff11b48246",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/y_train_4class.npy",
+      "sha256": "8efae1608ec54c59b4470932f6c77240a0b3320e0c72bee5882ab68c3b87887c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_preprocessed/y_val_4class.npy",
+      "sha256": "1201946680ae9e8bc37c57b0e0b39f8f07e11d91f412ea3d46e5dea8f4cb366f",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/X_test_windows.npy",
+      "sha256": "cfc5d0bad0216bd0526d116a8e26a675d7cf7b9f0ad6a618c83bfdee28f91f28",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/X_train_windows.npy",
+      "sha256": "554c59e2ea2f71bde477f97cb5a93df41420e2cef4a804458312b2906f8528a1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/X_val_windows.npy",
+      "sha256": "87aa1de65e390ebb64015118de59943f16eabe42d31fc63d866c3baa62c0a810",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/test_window_runs.npy",
+      "sha256": "ee29db1abd9de097520b0371b21f443d1c7b3977a6dd884e2259d719c8caea27",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/train_window_runs.npy",
+      "sha256": "bab71545c18e79991e2c8fa7e4a06ce5371e0f8e641b359fbd5c336517830403",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/val_window_runs.npy",
+      "sha256": "6426720a7325b677d831ecc1ae363064e526240f43d4ef88f991e43f840c6887",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/y_test_windows.npy",
+      "sha256": "a917cee67146687acfb81e1b21949bda6ef1112d9a0e1c96bf912130c7084f80",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/y_train_windows.npy",
+      "sha256": "12ae9d37504c8eb352f80709471d0744b04ebbfadb891471ba4608b3a3646bac",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_20features/y_val_windows.npy",
+      "sha256": "e896ff9a9ff8dc505b10042c285ff94f6847191de916a94f34c1ca3071e99c02",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/X_test_windows.npy",
+      "sha256": "7281ba9a740cd5b5b1bb2c1c15947e88f5ace9124f7e762dccf1ec472488dba9",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/X_train_windows.npy",
+      "sha256": "055fbaf033dad437d63e31f933150f8b1e04512d20a7dd84ea8b1812f6ec3ce3",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/X_val_windows.npy",
+      "sha256": "f002af390d4413e93383fb56f44f4d025d2df4051e3b80378eb2d18c30349226",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/test_window_runs.npy",
+      "sha256": "ee29db1abd9de097520b0371b21f443d1c7b3977a6dd884e2259d719c8caea27",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/train_window_runs.npy",
+      "sha256": "bab71545c18e79991e2c8fa7e4a06ce5371e0f8e641b359fbd5c336517830403",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/val_window_runs.npy",
+      "sha256": "6426720a7325b677d831ecc1ae363064e526240f43d4ef88f991e43f840c6887",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/y_test_windows.npy",
+      "sha256": "a917cee67146687acfb81e1b21949bda6ef1112d9a0e1c96bf912130c7084f80",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/y_train_windows.npy",
+      "sha256": "12ae9d37504c8eb352f80709471d0744b04ebbfadb891471ba4608b3a3646bac",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_30features/y_val_windows.npy",
+      "sha256": "e896ff9a9ff8dc505b10042c285ff94f6847191de916a94f34c1ca3071e99c02",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/X_test_windows.npy",
+      "sha256": "09dd7907ed6302056798392c71fe4ff424db0d4057367fd41c5af200aa3b1a94",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/X_train_windows.npy",
+      "sha256": "5ade7d5e22c7976eed3360a68d2a776cbf467bd28cdd7180b46fe34b5c3ebe53",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/X_val_windows.npy",
+      "sha256": "b6983ef78b3b1d2a810072304f82ae0afe5d55faa9a3253248ee30cede92f3b0",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/test_window_runs.npy",
+      "sha256": "ee29db1abd9de097520b0371b21f443d1c7b3977a6dd884e2259d719c8caea27",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/train_window_runs.npy",
+      "sha256": "bab71545c18e79991e2c8fa7e4a06ce5371e0f8e641b359fbd5c336517830403",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/val_window_runs.npy",
+      "sha256": "6426720a7325b677d831ecc1ae363064e526240f43d4ef88f991e43f840c6887",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/y_test_windows.npy",
+      "sha256": "a917cee67146687acfb81e1b21949bda6ef1112d9a0e1c96bf912130c7084f80",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/y_train_windows.npy",
+      "sha256": "12ae9d37504c8eb352f80709471d0744b04ebbfadb891471ba4608b3a3646bac",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/cleaned/multiclass_windows/reduced_40features/y_val_windows.npy",
+      "sha256": "e896ff9a9ff8dc505b10042c285ff94f6847191de916a94f34c1ca3071e99c02",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "data/raw/EVSE-B-HPC-Kernel-Events-Combined.csv",
+      "sha256": "a24222c65872cbf84f4ca1cdc0379b95384aa12b3562b450c957caf2e347eb5c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "deployment_artifacts/checkpoint_reference.txt",
+      "sha256": "2191cb48ec656b1d185469d8870bc0366e0b4fc239371314d170d0c6b8e9dcaa",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "deployment_artifacts/model_config.json",
+      "sha256": "fc589083e36c6117cad55bbba6242ff8173350cf2d946313f1abb69e7a42660b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "deployment_artifacts/standard_scaler.joblib",
+      "sha256": "86df86cf72e0c51159ce3503e09e85d90d58de878c6b8e16eb88eb1b00ab8a9f",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "deployment_artifacts/training_medians.csv",
+      "sha256": "8f4719aac8c309d83fd6364e99c84f8982dd09e790a0aa12cfd31932c61f5bea",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "deployment_artifacts/verification.json",
+      "sha256": "c368934400cd66fd2607151d393933cb5f7833f6b058cd574cb545b6a7dfd350",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/X_test_4class_windows.npy",
+      "sha256": "9dbb45ae3b703a49d794f2d1acfc8ec8ef2cc9f974fd883957e90379583e0527",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/X_train_4class_windows.npy",
+      "sha256": "716a0df598f341c9a0c9a01c179c3bcfbe0ea18130b2fa80a3d4bc52f8a65f18",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/X_val_4class_windows.npy",
+      "sha256": "1ca8c82ef887d16b0cafd698cf60421354e5b43551390130d7507f26dad007d3",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/multiclass_window_metadata.csv",
+      "sha256": "62916ca33d33b04a64dfa44121741ee631a251d7d23adf4d97243365ab6762e1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/test_window_runs.npy",
+      "sha256": "ee29db1abd9de097520b0371b21f443d1c7b3977a6dd884e2259d719c8caea27",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/train_window_runs.npy",
+      "sha256": "bab71545c18e79991e2c8fa7e4a06ce5371e0f8e641b359fbd5c336517830403",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/val_window_runs.npy",
+      "sha256": "6426720a7325b677d831ecc1ae363064e526240f43d4ef88f991e43f840c6887",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/y_test_4class_windows.npy",
+      "sha256": "a917cee67146687acfb81e1b21949bda6ef1112d9a0e1c96bf912130c7084f80",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/y_train_4class_windows.npy",
+      "sha256": "12ae9d37504c8eb352f80709471d0744b04ebbfadb891471ba4608b3a3646bac",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/data/cleaned/multiclass_windows/y_val_4class_windows.npy",
+      "sha256": "e896ff9a9ff8dc505b10042c285ff94f6847191de916a94f34c1ca3071e99c02",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/notebooks/01_dataset_audit.ipynb",
+      "sha256": "d8462d97de7b66decf4d05b7941283ad55d454e7554f38da76845276d00b951c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/notebooks/02_clean_dataset.ipynb",
+      "sha256": "1b6faa6b6da4efb9edd5a52e362e720f2cf445404010b466ee6f0f1b56f36710",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/notebooks/04_final_model_analysis.ipynb",
+      "sha256": "6bacce75bc1b5967ebd9e28ee9b6797bb02c9fb3424199b54a5a39ffab252397",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/notebooks/05_dashboard_preparation.ipynb",
+      "sha256": "ed69cbe1fefc517636b35e190245a142e1d4c64de4cf6b56cb56949b60bee194",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/notebooks/06_multiclass_final_experiments.ipynb",
+      "sha256": "07ab542a3709b9f21045f5b203ad3843591a150f3a57eb41fbfa20ce3bcc9e89",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/notebooks/notebooks/notebooks/07_multiclass_80_20_comparison.ipynb",
+      "sha256": "8cb197385633626c04aeda771c16795fb87784450dd70c0aa337e80988babf76",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/FINAL_CNN_LSTM_architecture_ablation.csv",
+      "sha256": "68ca658918e475ec3d20e8e4d6019b0d408e4f80888f267ca043a33981f30afc",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/FINAL_binary_multiseed_summary.csv",
+      "sha256": "8fae1798e877df4e42a3f1587e409b7bd2858f1a60f4c79154d77c67db62597a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/FINAL_comparable_deployment_complexity.csv",
+      "sha256": "0475423edfecddf080e6391b04ca757be218dc9b86f8c13d080a5b0dad103f2e",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/FINAL_deployment_complexity_comparison.csv",
+      "sha256": "4f9bbd3b96c8a298c0f27511afcf9baae29b633fd6833a10de0e5fd8c99570bd",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/FINAL_mcnemar_cnn_lstm_vs_transformer.csv",
+      "sha256": "cd6ab058aa27e268f4c8734ea7773aad42377a0f13a9c14800b83c499b51a7bf",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/ablation_comparison_34.csv",
+      "sha256": "8f6c6de642c834a79dcc6c42111d3951e47683940adcea13d2ca3ee407ca264a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/ablation_comparison_34.json",
+      "sha256": "b57987e491558dab5edcfb11ff24ae4e2b651b2ade189dc9b275015fe554b8d5",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/benign_run2_vs_run4_distribution_shift.csv",
+      "sha256": "a112094d14f66f6d1362c4bcc98ee08501f96caf386d2b21e3d8056fd9da426d",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/benign_run2_vs_run4_distribution_shift_summary.json",
+      "sha256": "44d2087cba498ab8dd79a079a394a4af1bb20806264c947a5ad82fd2de9ccab7",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/benign_run2_vs_run4_feature_shift.csv",
+      "sha256": "e20a62d0a407fa95bffdad8481881a44a4992b8eed92df4ee66fe12b75561b07",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/benign_run2_vs_run4_feature_shift_summary.json",
+      "sha256": "ce249f9fb5ac0a464d241a5226a39daab4c7f5277ec241f33d1cf72a43126de1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_lstm_34_best.pt",
+      "sha256": "ad4be4ffd42a68d3f9f847952c25684464dd210ce081fa96e721ffd7aa13f7d1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_lstm_34_results.json",
+      "sha256": "abf7b68154d6b97758637a88895e549fa063e0126b850bd83967ba3666ee2ecd",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_4class_FINAL_test_results.json",
+      "sha256": "e1aec4b06885370409654c90d2ac4af847b1153fb3581b776175978d68056bd6",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_4class_best.pt",
+      "sha256": "ea8744db5eeef89ad6020a47d0d4de4a8fe6309946fb8af68dfd4a8d0f0757e1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_4class_per_class_metrics.csv",
+      "sha256": "c85d8c8b7d01f58612278fd736ca87adfbebe56bec598535cd06247a072e7553",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_4class_training_history.csv",
+      "sha256": "89baa25a6dd6859ab5a9040dfce1bd715b3b17c36c5ff620b8f1333c4d4ae603",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_4class_training_summary.json",
+      "sha256": "e2b0166a9be03dea5df7cc6046804f420a41b8f6b585aeb1173881c946922682",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_attention_34_best.pt",
+      "sha256": "b896b55db2ff2eeba76b37c8031394dde786a4299922592d8f1da7b003827910",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_attention_34_results.json",
+      "sha256": "a4625547e7d176b4483691e573f78bb43127b9551842cd7f556b968656b2a059",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_mean_34_best.pt",
+      "sha256": "bbcf5ea9f556f7cdcea73ec699be4918a61d691ef1b748c878895de7096dc0b7",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_only_mean_34_results.json",
+      "sha256": "4f7ae661372629e8611094d53c3b014e25b1445127d80733c6e561cbb0ad7d74",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_20features_best.pt",
+      "sha256": "be55fed77d3515d888b9598d73fd6db0fb62ff6c7a77b7e85d0016eb02e5cabf",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_20features_history.csv",
+      "sha256": "af823f58d12b24cbabd24afb00b142a1bb0a17e25b4446fd019d3bab919885b6",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_20features_per_class.csv",
+      "sha256": "55a68fa4d010ccf71847d370be3040bb89619be14f8cc73d2444b1003183b523",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_20features_run_level.csv",
+      "sha256": "cd9c0aa1cccbb84da5d43c9840b0f68a1c70e1c62b0e40b5ae11c6ca4652cb2f",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_20features_test_results.json",
+      "sha256": "367c35e9d431326824c4ab15c84a6b980ded06fa633e79616697a60064087e07",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_30features_best.pt",
+      "sha256": "466785b5d6e6b32ae83151ac6d40483f34ed7f2dc4e9a1a6159f202382c616fd",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_30features_history.csv",
+      "sha256": "1f5740b02623bd41ed10b21eb4e66ebbc3914621d2578d310db20b15d3d0cbfe",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_30features_per_class.csv",
+      "sha256": "bad7f5d2f4c339e733eea74cd4d9db361c814fcc997097d34f1762b0f56a3e92",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_30features_run_level.csv",
+      "sha256": "83f2492778afd3ccee1ad03607a54f4137104d3a2f37b8e6a0144d39c9610756",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_30features_test_results.json",
+      "sha256": "d09520bed0910902cdc9f5028ba50a776853685ba8af88e55a7ca4ca4ae781ee",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_40features_best.pt",
+      "sha256": "495f32e507a4ef1568ec4e3b55bc3e1004946aa4b4d8ecd729b91fcbeaf75c31",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_40features_history.csv",
+      "sha256": "c2d668b7f8f14f4236bd77af425c46fc0980b887fddd36e69110074cd88d4f7d",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_40features_per_class.csv",
+      "sha256": "878170c5999d68f456cfc96a5ba5202b91e266cfc2a28e93609bfe6f2c8786c1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_40features_run_level.csv",
+      "sha256": "9775c6806e0b5daae27c958897f8d67841fcefff4b4e2a19ed02100d471d858b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_40features_test_results.json",
+      "sha256": "8b48547e7519fa5f3913b03e0cf9cae7000d287d7c9268dfa510bfa36fe707b4",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_FINAL_test_results.json",
+      "sha256": "3450368154717fbc95f7c2945ea2ec903d46e560f1eed8352f8000ccda69b432",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_best.pt",
+      "sha256": "08af118d4651f622f84ac07fdda765a946f1222fa3bde11b524df60391543fd3",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_per_class_metrics.csv",
+      "sha256": "e734ab2ac8e494d436d8d08e86f74d15ffe8c024d4695ea0726d55ddb0257bfb",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_training_history.csv",
+      "sha256": "5629bc4ef0a559143c786efdd5ab1e99d379f26baf96797dc5d30f6258369dd6",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_training_summary.json",
+      "sha256": "9dcfcbb4c9a46c1a37b6324041e1e17049c8f2ad7ef824b6a8fedbef8a34a06f",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_no_attention_4class_FINAL_test_results.json",
+      "sha256": "22a2db995c65ed8f84ca8a43fbf86f82a71825e314407b4c59828d4b7a33eb22",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_no_attention_4class_best.pt",
+      "sha256": "199ceca384cad879b1f38856d9616a4e45fe566d09444ec85e623683a4a2289e",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_no_attention_4class_per_class_metrics.csv",
+      "sha256": "5a134013b754be1aa632eb44d9adc1ca00cf7255c398f25329097f35d3cacbd3",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_no_attention_4class_training_history.csv",
+      "sha256": "d47f303bbdaea50c076cb46264de2b432ff4b6e2283bedc7331418442b517fed",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_no_attention_4class_training_summary.json",
+      "sha256": "f16450555ba2ea85d4de8972f30f7949ee1076c47f69f02c8e420fbca286d747",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/corrected_feature_set_20.csv",
+      "sha256": "ff3a83176e0102580c0e0fd6102c3bf9b2507bb9bd4a5b107c8330b42fa64722",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/corrected_feature_set_30.csv",
+      "sha256": "fc4a61f2a3ea040190194d0c8cfb433727e8a3c19e3a6754ee1e15b1acc30dbd",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/corrected_feature_set_40.csv",
+      "sha256": "08e82db47f1a331244501e543ed7ea95fcf4265692a1be553d0d34f203954b55",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/corrected_robust_feature_set_summary.csv",
+      "sha256": "bbbeaa4ab5d2bc296c2434cef705956157285320b24458502805e684dcf5979c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/final_96feature_run_level_diagnostic.csv",
+      "sha256": "629b11f8d2d2448c1274f98d664f90760e83e4fd0844682af5fd8434bff9c530",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/final_binary_model_comparison.csv",
+      "sha256": "e310e4766f831547a84a299b15a805dbf67c8142e534051ca103ad1a66d3d309",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/full_model_run_level_generalization.csv",
+      "sha256": "0e557c9464d76f3bd83298eba75461d81dafb99585b784cee4fa5617eae6c2ab",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/full_model_temporal_attention_mean.csv",
+      "sha256": "28381f6f0c0e4d23aff4ec025bb01283e8bc33bdaac72f1c91c97d89bceb9868",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/logistic_regression_34_results.json",
+      "sha256": "5a7b10a3411bf03a62bb8abd12cbed73ae73a9be1e95351e4455353f00d91228",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/lstm_only_34_best.pt",
+      "sha256": "d02a442e7d889179ea87add27f45199b04c1884887c558752ab67c71d07cf267",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/lstm_only_34_results.json",
+      "sha256": "8b15952c9969fdf9d23fd8509cda25cd32a6b3d42021a7fe99ec74d962242c22",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/mcnemar_cnn_lstm_vs_transformer.json",
+      "sha256": "97838f95eddda3c9836c282fbb5b7baa3fc492bd3dffbd0f05eb26a356be96bc",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_confusion_matrix.csv",
+      "sha256": "55a89fba97e195945ef8fd6dd6759a25ad028e4902fb9f2811fa81aa50af43ee",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_features.csv",
+      "sha256": "9331c4455e843b75cdd5ab6b3249bd132fdec139270ddd6dcbbf6b7117eb392b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_history.csv",
+      "sha256": "f02be5aeeb7520538b1f36c20a336d7390e49f48d2e94db977a42c41111160b9",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_per_class.csv",
+      "sha256": "60e31b900189fa0afb6bbeb2e2a8bb642b543dd6895e988283fccf510bb758cc",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_predictions.csv",
+      "sha256": "fc3102fa30cab3df67b877c47dba969f365c94e4cddf3ff55f9365d432ea6e81",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_preprocessing.csv",
+      "sha256": "791f033ec37a71c8f32639b9f7577448a6b4fbe4dd8beedbddf9572c03fc423b",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_results.json",
+      "sha256": "07bedc689d0ef7d5c9b10f1e0a0b142312d6a9a54f87c60866877e7aa5274fbb",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_transformer.pt",
+      "sha256": "df5bc57728cfc043239ad828b07071e04395216c8ebf3df4ef16c1d6cf342d32",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_protocol_comparison.csv",
+      "sha256": "ded4ac319dec5c0e31e819dc4b06d5879544686fe9fe275b2ca3f847bf7caef9",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_ablation_comparison.csv",
+      "sha256": "b97585890ee880615fe936047e8c399bebb36f3e2836316ba73ad0a0f9b311c1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_ablation_comparison.json",
+      "sha256": "bfc90a3918e6837e04197105fe1e70298fff7404cfc86703fff1e7ad07b7da5e",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_feature_discrimination_stability.csv",
+      "sha256": "2ace5b7e954d801010e8d15e1748c17fe92226dd979161331a7bd99eb123add1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_feature_run_stability.csv",
+      "sha256": "0fed45f170095089a94a205ddcd1d63e13825c2681d0b7b205d3593f4a88080a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_run_level_distribution_shift.csv",
+      "sha256": "59602582de81eb1da185e3f87eaafcad4bd2479d78fed2a3926d160c8dd605e7",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_run_level_distribution_shift_summary.csv",
+      "sha256": "3a741f26bab9af7c649896734b43908774681d0f74352c8362e05d86807d73b1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiclass_run_level_distribution_shift_summary.json",
+      "sha256": "b190c858e57a19769c02d821966a090030ff2cb41c2ab8cdfb1668551b031b83",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiscale_tcn_se_attention_best.pt",
+      "sha256": "507ce8cfdae36b1f21e7e86de64396e74783510cc0616c64801f14da2dfe93a2",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiscale_tcn_se_attention_training_history.csv",
+      "sha256": "a67b83a8d502aa9a43c6982768d7a4e477137c30bbdf25860fc430827ded7907",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiseed_results.csv",
+      "sha256": "c0d794c53d495fe9dc3ea4b548a160ec77e336a471066a84a361bdf6533d2f02",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiseed_results.json",
+      "sha256": "ef349943db0fecd923aa3f3e3efa74429a07c53b8c0a959b6e270e61173224c8",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/multiseed_summary.csv",
+      "sha256": "913b98e91242d1a6ae2c5546c1832b9adaac5b133619fc5e75c541a15c719926",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_FINAL_predictions.csv",
+      "sha256": "86e1d26fd8dcb49c6f3859ce9c657825688b1109ce609eab51fbe33cae7b436f",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_FINAL_test_results.json",
+      "sha256": "c414e1d4b79d8a01be223b92f00cfee3cf00f6ac6571cda526b9fc755f277934",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_selected_threshold.json",
+      "sha256": "e38dfaef974253dcfec394a3df8b89a193e769dddf48e73439151399a49aa157",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_strict_best.pt",
+      "sha256": "2a37c7d0934a1b2645512455cd0069d20dbf340be141ba2ffea7faf08072b4fc",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_strict_history.csv",
+      "sha256": "0cf1168effbc904635f0f5cb348d831f7013c75d8a764ce2ad44471723e35775",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_strict_test_predictions.csv",
+      "sha256": "c817125615abd5645e23a0a3da7f5fd6d56839872946a6c5da70fa8696747eb7",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_strict_test_results.json",
+      "sha256": "0c59f09141e0c31274f297cc93dd34354566fed02651e89ab70d92ee71cf6a60",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/multiscale_tcn_se_attention_validation_thresholds.csv",
+      "sha256": "cc5045b0a1efffca85360676f88e79aa9d82e7bc1e7f81550fc6c1174db6c5dd",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/transformer_33_strict_FINAL_predictions.csv",
+      "sha256": "8ad66c37f07cb1929ecf0a2fb0e02a5fc8227e82ad18cb0823be80d7042ac7db",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/transformer_33_strict_FINAL_test_results.json",
+      "sha256": "6309779b6756564102bd8194ebdd8ba498f4bf0e2909f6e83adf1c8a3915165a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/transformer_33_strict_best.pt",
+      "sha256": "f78f79f9d930abeabb02adf97de9282511c8c975ed9f952d02e64995a3d85f76",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/results/transformer_33_strict_history.csv",
+      "sha256": "0fa67e15242cee0afa922f37fead98685b55b6b4d4972480d2ba8a1448ac5e53",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/robust_20_features.csv",
+      "sha256": "1cd6573b4c839f8b8829110741614ca5f6d7b337c7517068b1f76592613a77c4",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/robust_40_features.csv",
+      "sha256": "d858af60423c6c542e5b3efd0418574e044a4de5f06b248acfebbb6afd2a3b24",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/robust_50_features.csv",
+      "sha256": "05f1e8f6deb3cf352eb7e62e6e0e7f49c2d366e8358a50994c9155b1485d7dd7",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/robust_feature_set_summary.csv",
+      "sha256": "77f8360109ba6bd8e64d87bb2f2993fe248cfb0bdf7583dd8a48b82141b4fd2a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/robust_feature_test_comparison.csv",
+      "sha256": "18caed6381a47371c17019d9d418f39ff8b2678bd48e3766dbbae90aebb81262",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/robust_feature_training_comparison.csv",
+      "sha256": "0d6b001986fa0df40001c2146a90ab52da95879b0fdccbfe4feb03b3604a3ffa",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/run_invariant_normalization_class_summary.csv",
+      "sha256": "3711740acdb9f0f1121ccc2a01a2d99fd44962813cc3ca06d86279d0ef4ca03e",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/run_invariant_normalization_diagnostic.csv",
+      "sha256": "76b5fc3e0ab22c22a03ddeba778d425a43b769ac0ea28bb4e59794d03859c1b9",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/run_invariant_normalization_diagnostic_summary.json",
+      "sha256": "f3b98ab83a00228c079908a360e466b6ebdc70bcb94370ba6c2ef5739f1f2547",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/stable_discriminative_20_features.csv",
+      "sha256": "3e83b1341f9a3c5330a2860cb922c02f331548870b48f240407111c92f2598ba",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/stable_discriminative_30_features.csv",
+      "sha256": "9912b642826c3ee175ec4a745334c7cce10e12a3d24f66ad5d3c2b9dba11915c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/stable_discriminative_40_features.csv",
+      "sha256": "6e610124c2f9281b2a0e6fbfce19435703b4627098d7441c8fb0d655bf7f9fe5",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/training_reference_normalization_class_summary.csv",
+      "sha256": "7184241ad8a7e41d3eb79e571def71108e4bd2ea58cccb321ae24fdad2efa211",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/training_reference_normalization_diagnostic.csv",
+      "sha256": "6fd6ddedb03b187a013bdcf779b267f7ee87815a62d81665ab5c3c7a5124ee1a",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/training_reference_normalization_summary.json",
+      "sha256": "4b3e1e3e247fdd20b29ff4cccf2c5a0eb6f1a08460a2f045b4c039b62ec29194",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_34_best.pt",
+      "sha256": "c4cb11775a38ded1e20d8af82b97df816cb5f6b4d068ff660765f89e8c8520a0",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_34_results.json",
+      "sha256": "5b21620d5be68b741cf2a58a5d6a5f161a4882b599dfb779fcb83617ee4c9500",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_4class_FINAL_test_results.json",
+      "sha256": "d69ef643abf70305bb48da8854797fad591c40b877811aa557cf1730866db6ec",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_4class_best.pt",
+      "sha256": "98b17b7ef1de97ab686673cedc2c95bce3ef5c03b6fbf2de123dbf67f305a230",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_4class_per_class_metrics.csv",
+      "sha256": "ba04ca385c26a24384b3668fc62186ecd5228f879a4e0a6cb36f074adb5309f1",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_4class_training_history.csv",
+      "sha256": "ead2bfab824577323840a9bf3be03a5e064090d32e5579592bfa7b546234f6fe",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/transformer_4class_training_summary.json",
+      "sha256": "b5e6db8242b4a239d59bf946aea28473b876f035a006757b5be03781d34d3c0c",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/xgboost_4class_classification_report.csv",
+      "sha256": "b5b50ae4a8529d3528aafe51f9f2e8ffceab79e7faa389abb4f703ad48244426",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/xgboost_4class_confusion_matrix.csv",
+      "sha256": "c5f6d7916c37ed0e8c61ecf3882feb501f7b7f8f2784c5545943af18ab72ed11",
+      "unchanged_from_phase6_5": true
+    },
+    {
+      "path": "notebooks/results/xgboost_4class_summary.csv",
+      "sha256": "1d2c8e71f5cdc0b80e71e2931a90fce489021cf56d3496fa5bc87ef0b4256550",
+      "unchanged_from_phase6_5": true
+    }
+  ]
+}

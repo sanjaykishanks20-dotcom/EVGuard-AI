@@ -1,0 +1,70 @@
+[
+  {
+    "path": ".venv/Lib/example.py",
+    "ignored": true
+  },
+  {
+    "path": "frontend/node_modules/example.js",
+    "ignored": true
+  },
+  {
+    "path": "frontend/.next/cache/x",
+    "ignored": true
+  },
+  {
+    "path": ".env.local",
+    "ignored": true
+  },
+  {
+    "path": ".aws/credentials",
+    "ignored": true
+  },
+  {
+    "path": "data/external/secret.csv",
+    "ignored": true
+  },
+  {
+    "path": "notebooks/data/cleaned/sample.npy",
+    "ignored": true
+  },
+  {
+    "path": "notebooks/results/cross_dataset/harmonized_2025.csv",
+    "ignored": true
+  },
+  {
+    "path": "models/transformer_33_strict_best.pt",
+    "ignored": true
+  },
+  {
+    "path": "notebooks/results/cnn_lstm_34_best.pt",
+    "ignored": true
+  },
+  {
+    "path": "notebooks/results/results/transformer_33_strict_best.pt",
+    "ignored": false
+  },
+  {
+    "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_transformer.pt",
+    "ignored": false
+  },
+  {
+    "path": "notebooks/results/cross_dataset/cicev2025_internal_results.csv",
+    "ignored": false
+  },
+  {
+    "path": "notebooks/notebooks/11_cross_dataset_evaluation.ipynb",
+    "ignored": false
+  },
+  {
+    "path": "frontend/src/data/research.json",
+    "ignored": false
+  },
+  {
+    "path": "deployment_artifacts/standard_scaler.joblib",
+    "ignored": false
+  },
+  {
+    "path": "README.md",
+    "ignored": false
+  }
+]

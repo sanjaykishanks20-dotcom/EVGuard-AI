@@ -1,0 +1,65 @@
+{
+  "experiment": "CNN-only mean-pooling ablation",
+  "seed": 42,
+  "features": 34,
+  "window_size": 10,
+  "architecture": {
+    "conv1": "Conv1D(34, 64, kernel_size=3, padding=1)",
+    "conv2": "Conv1D(64, 64, kernel_size=3, padding=1)",
+    "pooling": "mean pooling across temporal dimension",
+    "dropout": 0.3,
+    "classifier": "Linear(64, 1)"
+  },
+  "parameters": 19265,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "max_epochs": 100,
+  "patience": 10,
+  "pos_weight": 2.300505,
+  "best_epoch": 95,
+  "best_validation_loss": 0.0191671066058352,
+  "training_time_seconds": 15.479171300000417,
+  "validation": {
+    "loss": 0.0191671066058352,
+    "auc": 1.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        222,
+        0
+      ],
+      [
+        0,
+        36
+      ]
+    ]
+  },
+  "test": {
+    "loss": 4.707959007240083,
+    "threshold": 0.5,
+    "auc": 0.9859370334202265,
+    "accuracy": 0.15967623252391464,
+    "precision": 0.15967623252391464,
+    "recall": 1.0,
+    "f1": 0.2753807106598985,
+    "fpr": 1.0,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        0,
+        1142
+      ],
+      [
+        0,
+        217
+      ]
+    ]
+  }
+}

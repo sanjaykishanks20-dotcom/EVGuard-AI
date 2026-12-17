@@ -1,0 +1,21 @@
+{
+  "comparison": "Benign Run 2 vs Run 4",
+  "n_features": 96,
+  "fdr_significant_features": 64,
+  "percentage_fdr_significant": 66.66666666666667,
+  "median_ks": 0.7072111207645526,
+  "mean_ks": 0.5047965537214016,
+  "maximum_ks": 1.0,
+  "top_10_features": [
+    "l1d_cache_wb_clean",
+    "ipi_ipi_exit",
+    "syscalls_sys_exit_rt_sigprocmask",
+    "syscalls_sys_exit_getpid",
+    "syscalls_sys_enter_write",
+    "syscalls_sys_exit_ppoll",
+    "L1-icache-load-misses",
+    "dsb_spec",
+    "strex_fail_spec",
+    "irq_softirq_exit"
+  ]
+}

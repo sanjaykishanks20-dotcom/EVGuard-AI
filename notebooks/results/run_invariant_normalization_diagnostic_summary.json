@@ -1,0 +1,7 @@
+{
+  "features": 96,
+  "overall_median_ks_before": 0.3989783796626277,
+  "overall_median_ks_after": 0.24070726733407488,
+  "overall_median_reduction_percent": 39.669094967498914,
+  "note": "Diagnostic only. Within-run normalization was not used for model training or test-set model selection."
+}

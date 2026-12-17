@@ -1,0 +1,49 @@
+{
+  "method": "training_reference_normalization",
+  "n_features": 96,
+  "train_runs": [
+    1,
+    2,
+    14,
+    15,
+    17,
+    19,
+    20,
+    25,
+    26,
+    29,
+    37,
+    5,
+    8,
+    11,
+    13,
+    16,
+    18,
+    21,
+    27,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "val_runs": [
+    6,
+    7,
+    10,
+    9,
+    24,
+    28
+  ],
+  "test_runs": [
+    3,
+    4,
+    12,
+    23,
+    22
+  ],
+  "overall_median_ks_after": 0.3989783796626277,
+  "benign_run2_vs_run4_median_ks": 0.7072111207645526
+}

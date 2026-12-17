@@ -1,0 +1,3 @@
+Protocol,Architecture,Parameters,Accuracy,Macro_F1,Macro_ROC_AUC,Benign_Recall,DoS_Recall,Recon_Recall,Cryptojacking_Recall,Test_Windows
+Within-run chronological 60/20/20,Transformer-only,73412,0.9847161572052402,0.957139695568293,0.994946384338321,1.0,0.9433962264150944,0.8571428571428571,1.0,916
+Strict run-held-out,Transformer-only,73412,0.0836,0.2638,,0.0,1.0,1.0,0.0,1937

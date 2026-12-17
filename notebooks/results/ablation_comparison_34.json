@@ -1,0 +1,54 @@
+[
+  {
+    "Model": "CNN-LSTM",
+    "Test AUC": null,
+    "Test Accuracy": null,
+    "Test Precision": null,
+    "Test Recall": null,
+    "Test F1": null,
+    "Test FPR": null,
+    "Test FNR": null,
+    "Parameters": 52545,
+    "Training Time (s)": null,
+    "Best Epoch": null
+  },
+  {
+    "Model": "CNN-only Mean",
+    "Test AUC": 0.9859370334202265,
+    "Test Accuracy": 0.15967623252391464,
+    "Test Precision": 0.15967623252391464,
+    "Test Recall": 1.0,
+    "Test F1": 0.2753807106598985,
+    "Test FPR": 1.0,
+    "Test FNR": 0.0,
+    "Parameters": 19265,
+    "Training Time (s)": 15.479171300000417,
+    "Best Epoch": 95
+  },
+  {
+    "Model": "CNN-only Attention",
+    "Test AUC": 0.872840113956435,
+    "Test Accuracy": 0.3031640912435614,
+    "Test Precision": 0.18642611683848798,
+    "Test Recall": 1.0,
+    "Test F1": 0.3142650253439537,
+    "Test FPR": 0.829246935201401,
+    "Test FNR": 0.0,
+    "Parameters": 19330,
+    "Training Time (s)": 12.799654999999802,
+    "Best Epoch": 57
+  },
+  {
+    "Model": "LSTM-only",
+    "Test AUC": 1.0,
+    "Test Accuracy": 0.17365710080941868,
+    "Test Precision": 0.1619402985074627,
+    "Test Recall": 1.0,
+    "Test F1": 0.27874116891457934,
+    "Test FPR": 0.9833625218914186,
+    "Test FNR": 0.0,
+    "Parameters": 25665,
+    "Training Time (s)": 20.475701899999876,
+    "Best Epoch": 100
+  }
+]

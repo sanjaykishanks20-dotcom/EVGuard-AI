@@ -1,0 +1,64 @@
+Protocol,Model,Run,Target,Windows,Accuracy,Mean DoS Probability
+Original,Logistic Regression,4,0,1142,1.0,0.00013639696408063173
+Original,Logistic Regression,6,1,58,1.0,1.0
+Original,Logistic Regression,7,1,52,1.0,0.9999997615814209
+Original,Logistic Regression,10,1,53,1.0,1.0
+Original,Logistic Regression,12,1,54,1.0,0.9999998807907104
+Original,Random Forest,4,0,1142,0.0,0.9350000000000004
+Original,Random Forest,6,1,58,1.0,1.0
+Original,Random Forest,7,1,52,1.0,1.0
+Original,Random Forest,10,1,53,1.0,1.0
+Original,Random Forest,12,1,54,1.0,1.0
+Original,XGBoost,4,0,1142,0.0,0.9980699419975281
+Original,XGBoost,6,1,58,1.0,0.9986192584037781
+Original,XGBoost,7,1,52,1.0,0.9987645745277405
+Original,XGBoost,10,1,53,1.0,0.9984976649284363
+Original,XGBoost,12,1,54,1.0,0.9981118440628052
+Fold_1,Logistic Regression,4,0,1142,1.0,3.0254677767516114e-05
+Fold_1,Logistic Regression,6,1,58,1.0,1.0
+Fold_1,Logistic Regression,7,1,52,1.0,1.0
+Fold_1,Logistic Regression,10,1,53,1.0,1.0
+Fold_1,Logistic Regression,12,1,54,1.0,1.0
+Fold_1,Logistic Regression,15,1,52,1.0,0.9999995827674866
+Fold_1,Logistic Regression,17,1,55,1.0,0.9999992847442627
+Fold_1,Logistic Regression,26,1,53,1.0,1.0
+Fold_1,Random Forest,4,0,1142,0.0,0.8983056042031525
+Fold_1,Random Forest,6,1,58,1.0,1.0
+Fold_1,Random Forest,7,1,52,1.0,0.9999038461538462
+Fold_1,Random Forest,10,1,53,1.0,1.0
+Fold_1,Random Forest,12,1,54,1.0,0.9999074074074075
+Fold_1,Random Forest,15,1,52,1.0,0.9940384615384615
+Fold_1,Random Forest,17,1,55,1.0,1.0
+Fold_1,Random Forest,26,1,53,1.0,0.999056603773585
+Fold_1,XGBoost,4,0,1142,0.0,0.9846348762512207
+Fold_1,XGBoost,6,1,58,1.0,0.9985641837120056
+Fold_1,XGBoost,7,1,52,1.0,0.9987037181854248
+Fold_1,XGBoost,10,1,53,1.0,0.9986737370491028
+Fold_1,XGBoost,12,1,54,1.0,0.9984006285667419
+Fold_1,XGBoost,15,1,52,1.0,0.9984073042869568
+Fold_1,XGBoost,17,1,55,1.0,0.998924970626831
+Fold_1,XGBoost,26,1,53,1.0,0.9988653659820557
+Fold_2,Logistic Regression,2,0,1142,0.0,0.9999412894248962
+Fold_2,Logistic Regression,14,1,53,1.0,1.0
+Fold_2,Logistic Regression,19,1,52,1.0,1.0
+Fold_2,Logistic Regression,20,1,46,1.0,0.9998794198036194
+Fold_2,Logistic Regression,23,1,56,1.0,1.0
+Fold_2,Logistic Regression,25,1,54,1.0,1.0
+Fold_2,Logistic Regression,29,1,50,1.0,0.9933407306671143
+Fold_2,Logistic Regression,37,1,51,1.0,1.0
+Fold_2,Random Forest,2,0,1142,0.0,0.9997416812609456
+Fold_2,Random Forest,14,1,53,1.0,0.9970754716981132
+Fold_2,Random Forest,19,1,52,1.0,0.9847115384615385
+Fold_2,Random Forest,20,1,46,1.0,0.971413043478261
+Fold_2,Random Forest,23,1,56,1.0,1.0
+Fold_2,Random Forest,25,1,54,1.0,1.0
+Fold_2,Random Forest,29,1,50,0.96,0.9064999999999999
+Fold_2,Random Forest,37,1,51,1.0,0.9971568627450981
+Fold_2,XGBoost,2,0,1142,0.0,0.9989141821861267
+Fold_2,XGBoost,14,1,53,1.0,0.9989220499992371
+Fold_2,XGBoost,19,1,52,1.0,0.9987055063247681
+Fold_2,XGBoost,20,1,46,1.0,0.998208224773407
+Fold_2,XGBoost,23,1,56,1.0,0.9989234209060669
+Fold_2,XGBoost,25,1,54,1.0,0.9989235401153564
+Fold_2,XGBoost,29,1,50,1.0,0.9746868014335632
+Fold_2,XGBoost,37,1,51,1.0,0.9989234805107117

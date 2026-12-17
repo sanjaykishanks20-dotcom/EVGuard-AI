@@ -1,0 +1,57 @@
+{
+  "model": "CNN-only 4-class ablation",
+  "checkpoint": "c:\\Users\\Meghana H U\\OneDrive\\Documents\\EVSE_Cybersecurity_Project\\notebooks\\results\\cnn_only_4class_best.pt",
+  "seed": 42,
+  "window_size": 10,
+  "num_features": 96,
+  "num_classes": 4,
+  "parameter_count": 33380,
+  "best_epoch": 4,
+  "best_validation_loss": 0.49920645138574027,
+  "test_samples": 1937,
+  "accuracy": 0.4104284976768198,
+  "macro_precision": 0.5108877721943048,
+  "macro_recall": 0.75,
+  "macro_f1": 0.5208667736757624,
+  "weighted_precision": 0.38475201683862437,
+  "weighted_recall": 0.4104284976768198,
+  "weighted_f1": 0.3858235874675057,
+  "macro_roc_auc": 0.6406919773805322,
+  "weighted_roc_auc": 0.47902647422123806,
+  "macro_pr_auc": 0.6087765498259204,
+  "per_class_pr_auc": {
+    "Benign": 0.4122565832324757,
+    "DoS": 0.9999999999999999,
+    "Reconnaissance": 0.022849616071206155,
+    "Cryptojacking": 1.0
+  },
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      1142,
+      0
+    ],
+    [
+      0,
+      110,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      52,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      633
+    ]
+  ],
+  "inference_time_seconds": 0.06813569999940228,
+  "latency_ms_per_window": 0.03517589055209204,
+  "throughput_windows_per_second": 28428.562413198844
+}

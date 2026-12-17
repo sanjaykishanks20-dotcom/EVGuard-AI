@@ -1,0 +1,4 @@
+Model,Features,Parameters,Accuracy,Precision,Recall,F1,ROC-AUC,FPR
+CNN-LSTM,34,52545,0.1597,0.1597,1.0,0.2754,0.9999,1.0
+Transformer,33,69185,1.0,1.0,1.0,1.0,1.0,0.0
+Logistic Regression,34,35,0.2165,0.187,1.0,0.3151,0.0757,0.9991

@@ -1,0 +1,5 @@
+seed,features,parameters,best_epoch,accuracy,precision,recall,f1,roc_auc,fpr,fnr,fp,fn,Protocol,Test Windows,Experiment,protocol,balanced_accuracy
+42.0,33.0,69185.0,100.0,0.9833333333333333,1.0,0.9285714285714286,0.9629629629629629,1.0,0.0,0.07142857142857142,0.0,1.0,Random within-run,60,,,
+42.0,33.0,69185.0,100.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,Chronological within-run,60,,,
+42.0,33.0,69185.0,100.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,Original strict,1359,Original — Fixed Features,,1.0
+42.0,33.0,69185.0,100.0,0.1596762325239146,0.1596762325239146,1.0,0.2753807106598985,1.0,1.0,0.0,1142.0,0.0,Reversed strict,1359,Reversed — Fixed Features,,0.5

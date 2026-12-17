@@ -1,0 +1,45 @@
+{
+    "experiment": "34-feature Logistic Regression",
+    "num_features": 34,
+    "parameters": 35,
+    "training_time_seconds": 3.6841169999997874,
+    "threshold": 0.5,
+    "validation": {
+        "auc": 0.9961863533292105,
+        "accuracy": 0.9971988795518207,
+        "precision": 0.9921259842519685,
+        "recall": 1.0,
+        "f1": 0.9960474308300395,
+        "fpr": 0.004329004329004329,
+        "fnr": 0.0,
+        "confusion_matrix": [
+            [
+                230,
+                1
+            ],
+            [
+                0,
+                126
+            ]
+        ]
+    },
+    "test": {
+        "auc": 0.07571350569877372,
+        "accuracy": 0.21652421652421652,
+        "precision": 0.18699186991869918,
+        "recall": 1.0,
+        "f1": 0.3150684931506849,
+        "fpr": 0.9556907037358818,
+        "fnr": 0.0,
+        "confusion_matrix": [
+            [
+                51,
+                1100
+            ],
+            [
+                0,
+                253
+            ]
+        ]
+    }
+}

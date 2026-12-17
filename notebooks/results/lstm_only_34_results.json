@@ -1,0 +1,64 @@
+{
+  "experiment": "LSTM-only ablation",
+  "seed": 42,
+  "features": 34,
+  "window_size": 10,
+  "architecture": {
+    "lstm": "LSTM(input_size=34, hidden_size=64, num_layers=1)",
+    "temporal_representation": "last timestep",
+    "dropout": 0.3,
+    "classifier": "Linear(64,1)"
+  },
+  "parameters": 25665,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "max_epochs": 100,
+  "patience": 10,
+  "pos_weight": 2.300505,
+  "best_epoch": 100,
+  "best_validation_loss": 0.003218305037291937,
+  "training_time_seconds": 20.475701899999876,
+  "validation": {
+    "loss": 0.003218305037291937,
+    "auc": 1.0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        222,
+        0
+      ],
+      [
+        0,
+        36
+      ]
+    ]
+  },
+  "test": {
+    "loss": 2.0899818783312094,
+    "threshold": 0.5,
+    "auc": 1.0,
+    "accuracy": 0.17365710080941868,
+    "precision": 0.1619402985074627,
+    "recall": 1.0,
+    "f1": 0.27874116891457934,
+    "fpr": 0.9833625218914186,
+    "fnr": 0.0,
+    "confusion_matrix": [
+      [
+        19,
+        1123
+      ],
+      [
+        0,
+        217
+      ]
+    ]
+  }
+}
