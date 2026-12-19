@@ -81,7 +81,7 @@
       "parameters": 80330,
       "samples": 1359,
       "scope": "Temporal windows",
-      "source": "notebooks/results/results/multiscale_tcn_se_attention_strict_test_results.json",
+      "source": "notebooks/results/multiscale_tcn_se_attention_strict_test_results.json",
       "training_seconds": null
     },
     {
@@ -95,7 +95,7 @@
       "parameters": 69185,
       "samples": 1359,
       "scope": "Temporal windows",
-      "source": "notebooks/results/results/transformer_33_strict_FINAL_test_results.json",
+      "source": "notebooks/results/transformer_33_strict_FINAL_test_results.json",
       "training_seconds": null
     }
   ],
@@ -5459,7 +5459,7 @@
         "y": 1.0
       }
     ],
-    "source": "notebooks/results/results/transformer_33_strict_FINAL_predictions.csv"
+    "source": "notebooks/results/transformer_33_strict_FINAL_predictions.csv"
   },
   "dataset": {
     "class_pure": true,
@@ -5627,7 +5627,7 @@
     "tp": 217,
     "window_size": 10
   },
-  "production_source": "notebooks/results/results/transformer_33_strict_FINAL_test_results.json",
+  "production_source": "notebooks/results/transformer_33_strict_FINAL_test_results.json",
   "protocol": [
     {
       "Accuracy": 0.9847161572052402,
@@ -5679,7 +5679,7 @@
         "probability": 0.998120546
       }
     ],
-    "source": "notebooks/notebooks/02_clean_dataset.ipynb"
+    "source": "notebooks/02_clean_dataset.ipynb"
   },
   "sources": [
     {
@@ -5703,8 +5703,8 @@
       "sha256": "c368934400cd66fd2607151d393933cb5f7833f6b058cd574cb545b6a7dfd350"
     },
     {
-      "path": "notebooks/notebooks/02_clean_dataset.ipynb",
-      "sha256": "1b6faa6b6da4efb9edd5a52e362e720f2cf445404010b466ee6f0f1b56f36710"
+      "path": "notebooks/02_clean_dataset.ipynb",
+      "sha256": "5f78f5df9709a2b753a429bf75ce5066c5b73d3b1f65e61ee14cc39826506c32"
     },
     {
       "path": "notebooks/results/FINAL_CNN_LSTM_architecture_ablation.csv",
@@ -5763,6 +5763,10 @@
       "sha256": "ded4ac319dec5c0e31e819dc4b06d5879544686fe9fe275b2ca3f847bf7caef9"
     },
     {
+      "path": "notebooks/results/multiscale_tcn_se_attention_strict_test_results.json",
+      "sha256": "0c59f09141e0c31274f297cc93dd34354566fed02651e89ab70d92ee71cf6a60"
+    },
+    {
       "path": "notebooks/results/multiseed_results.csv",
       "sha256": "c0d794c53d495fe9dc3ea4b548a160ec77e336a471066a84a361bdf6533d2f02"
     },
@@ -5771,15 +5775,11 @@
       "sha256": "913b98e91242d1a6ae2c5546c1832b9adaac5b133619fc5e75c541a15c719926"
     },
     {
-      "path": "notebooks/results/results/multiscale_tcn_se_attention_strict_test_results.json",
-      "sha256": "0c59f09141e0c31274f297cc93dd34354566fed02651e89ab70d92ee71cf6a60"
-    },
-    {
-      "path": "notebooks/results/results/transformer_33_strict_FINAL_predictions.csv",
+      "path": "notebooks/results/transformer_33_strict_FINAL_predictions.csv",
       "sha256": "8ad66c37f07cb1929ecf0a2fb0e02a5fc8227e82ad18cb0823be80d7042ac7db"
     },
     {
-      "path": "notebooks/results/results/transformer_33_strict_FINAL_test_results.json",
+      "path": "notebooks/results/transformer_33_strict_FINAL_test_results.json",
       "sha256": "6309779b6756564102bd8194ebdd8ba498f4bf0e2909f6e83adf1c8a3915165a"
     },
     {

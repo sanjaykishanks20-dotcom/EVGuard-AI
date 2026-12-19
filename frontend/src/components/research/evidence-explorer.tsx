@@ -9,9 +9,9 @@ import { Matrix, metricPercent, Source } from "./shared";
 import { presentationRows, transformerArtifactIds } from "@/lib/research-presentation";
 
 const SECTIONS = [
-  ["benchmark", "Model Benchmarking"], ["rigor", "Rigorous Generalization"], ["protocols", "Evaluation Protocols"],
+  ["benchmark", "Model Benchmarking"], ["rigor", "Cross-run evaluation"], ["protocols", "Evaluation Protocols"],
   ["papers", "Paper Benchmarking"], ["subtypes", "Unseen Subtypes"], ["cross", "Cross-Dataset"],
-  ["improvement", "Generalization Improvement"], ["archive", "Notebook 09 Evidence"],
+  ["improvement", "Relative features"], ["archive", "Notebook 09 Evidence"],
 ] as const;
 const NOTES: Record<string, string> = {
   benchmark: "Our offline experiments: switch Original, Fold 1 and Fold 2 below. The grouped Transformer uses fresh 33-feature selection per split; it is not a replacement for the frozen operational detector. Compare ROC-AUC (ranking) with balanced accuracy and FPR at the fixed decision threshold.",
@@ -45,11 +45,11 @@ const METRIC_COLUMNS = [["accuracy", "Accuracy"], ["balanced_accuracy", "Balance
 
 function EvidenceChart({ rows }: { rows: EvidenceRow[] }) {
   const values = rows.map(row => ({ name: `${row.label}${row.benign_run != null ? ` · benign ${row.benign_run}` : ""}${row.protocol ? ` · ${pretty(row.protocol)}` : ""}${row.training ? ` · ${row.training}` : ""}`, ...row.metrics }));
-  return <><h3 className="research-subheading">Ranking versus classification · visible rows</h3><div className="table-wrap"><div className="evidence-chart" style={{ height: Math.max(240, rows.length * 55 + 90) }}><ResponsiveContainer width="100%" height="100%"><BarChart layout="vertical" data={values} margin={{ left: 10, right: 20, top: 10, bottom: 30 }}>
-    <CartesianGrid stroke="#263944" horizontal={false} /><XAxis type="number" domain={[0, 1]} tickFormatter={value => `${Math.round(value * 100)}%`} stroke="#93a9b8" label={{ value: "Metric value · higher is better", position: "insideBottom", offset: -20, fill: "#93a9b8" }} />
-    <YAxis type="category" dataKey="name" width={255} interval={0} fontSize={10} stroke="#93a9b8" />
-    <Tooltip contentStyle={{ background: "#14232e", border: "1px solid #304451" }} formatter={value => format(Number(value))} /><Legend verticalAlign="top" />
-    <Bar dataKey="balanced_accuracy" name="Balanced accuracy" fill="#48dbc0" isAnimationActive={false} /><Bar dataKey="roc_auc" name="ROC-AUC" fill="#8aaeff" isAnimationActive={false} />
+  return <><h3 className="research-subheading">Ranking versus classification · visible rows</h3><div className="table-wrap"><div className="evidence-chart" style={{ height: Math.max(240, rows.length * 86 + 90) }}><ResponsiveContainer width="100%" height="100%"><BarChart layout="vertical" data={values} margin={{ left: 10, right: 20, top: 10, bottom: 30 }}>
+    <CartesianGrid stroke="var(--line)" horizontal={false} /><XAxis type="number" domain={[0, 1]} tickFormatter={value => `${Math.round(value * 100)}%`} stroke="var(--muted)" label={{ value: "Metric value · higher is better", position: "insideBottom", offset: -20, fill: "var(--muted)" }} />
+    <YAxis type="category" dataKey="name" width={285} interval={0} fontSize={12} stroke="var(--muted)" />
+    <Tooltip contentStyle={{ background: "var(--panel)", border: "1px solid var(--line)" }} formatter={value => format(Number(value))} /><Legend verticalAlign="top" />
+    <Bar dataKey="balanced_accuracy" name="Balanced accuracy" fill="var(--blue)" isAnimationActive={false} /><Bar dataKey="roc_auc" name="ROC-AUC" fill="var(--teal)" isAnimationActive={false} />
   </BarChart></ResponsiveContainer></div></div></>;
 }
 
@@ -130,7 +130,7 @@ function RawTable({ rows }: { rows: EvidenceRow[] }) {
 export function EvidenceExplorer({ comparative = false }: { comparative?: boolean }) {
   const { data, error, retry } = useResearch("", catalogSchema);
   const [category, setCategory] = useState(comparative ? "benchmark" : "rigor");
-  const [artifactId, setArtifactId] = useState(comparative ? "benchmarks" : "seeds");
+  const [artifactId, setArtifactId] = useState(comparative ? "benchmarks" : "reversal");
   const choices = data?.artifacts.filter(item => item.category === category && (comparative || transformerArtifactIds.has(item.id))) ?? [];
   const selected = choices.find(item => item.id === artifactId) ?? choices[0];
   const sections = comparative ? SECTIONS : SECTIONS.filter(([key]) => ["rigor", "protocols", "subtypes", "cross", "improvement"].includes(key));
@@ -141,7 +141,7 @@ export function EvidenceExplorer({ comparative = false }: { comparative?: boolea
     {category === "cross" && <DatasetContext />}
     {!comparative && category === "cross" && <p className="notice">Default view: experimental row-level Feature Transformer, separate from the operational 33-feature Temporal Transformer. <Link href="/comparative-benchmarking">Open traditional ML comparisons in Comparative Benchmarking</Link>.</p>}
     {!data ? <LoadState error={error} retry={retry} /> : <>
-      <label className="field-label">Saved experiment<select aria-label="Saved experiment" value={selected?.id ?? ""} onChange={event => setArtifactId(event.target.value)}>{choices.map(item => <option key={item.id} value={item.id}>{item.title}{item.status === "unavailable" ? " — unavailable" : ` (${item.row_count})`}</option>)}</select></label>
+      <label className="field-label">Saved experiment<select aria-label="Saved experiment" value={selected?.id ?? ""} onChange={event => setArtifactId(event.target.value)}>{choices.map(item => <option key={item.id} value={item.id}>{item.title}{item.status === "unavailable" ? " — unavailable" : comparative ? ` (${item.row_count})` : ""}</option>)}</select></label>
       {selected && <EvidenceView key={selected.id} id={selected.id} comparative={comparative} />}
       <details className="research-details"><summary>Artifact availability · {data.artifacts.filter(item => item.status === "available").length}/{data.artifacts.length}</summary>{data.artifacts.filter(item => item.status !== "available").length === 0 ? <p className="caption">All registered research artifacts are available.</p> : data.artifacts.filter(item => item.status !== "available").map(item => <p key={item.id} className="notice">{item.expected_path}: {item.message}</p>)}<p className="caption">Published-paper numeric results are not supplied; all benchmark numbers shown here are our experiments.</p></details>
     </>}
@@ -157,6 +157,6 @@ export function FinalResearchFindings() {
       <li>Relative feature engineering substantially improved one direction but failed in the other. No tested representation solved bidirectional generalization.</li>
       <li>Direct cross-dataset transfer remains unsuccessful. Limited independent benign acquisitions constrain generalization claims; independent physical deployment validation remains pending.</li>
       <li>The original 33-feature model remains the operational demonstration baseline. All representation improvements are retrospective experiments on previously examined runs.</li>
-    </ul><InternalEvaluationFindings /><p className="research-copy"><Link className="button" href="/model-analytics">Explore all research experiments</Link></p>
+    </ul><InternalEvaluationFindings /><p className="transformer-links"><Link className="button" href="/model-analytics">Explore all research experiments</Link></p>
   </Panel>;
 }

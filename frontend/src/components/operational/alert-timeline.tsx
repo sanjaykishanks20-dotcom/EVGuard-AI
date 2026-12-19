@@ -46,7 +46,7 @@ export function AlertTimeline() {
         <div className="table-wrap"><table><thead><tr><th>Event</th><th>Run / window end</th><th>Class</th><th>DoS probability</th><th>Recorded time</th><th>Details</th></tr></thead>
           <tbody>{rows.map(alert => <tr key={`${alert.generation}-${alert.event_sequence}`}>
             <td>#{alert.event_sequence}</td><td>{alert.run_id} / {alert.window_end_source_index}</td>
-            <td><Badge tone="red">{alert.prediction}</Badge></td><td className="mono" title={String(alert.dos_probability)}>{percent(alert.dos_probability)}</td><td>{alert.recorded_time ?? "Unavailable"}</td>
+            <td><Badge tone="red">{alert.prediction === "DoS" ? "DoS Detected" : alert.prediction}</Badge></td><td className="mono" title={String(alert.dos_probability)}>{percent(alert.dos_probability)}</td><td>{alert.recorded_time ?? "Unavailable"}</td>
             <td><button aria-expanded={expanded === alert.event_sequence} onClick={() => setExpanded(expanded === alert.event_sequence ? null : alert.event_sequence)}>Inspect #{alert.event_sequence}</button></td>
           </tr>)}</tbody>
         </table></div>

@@ -1,0 +1,689 @@
+{
+  "original_files": 707,
+  "retained_original_files": 700,
+  "byte_identical_files": 684,
+  "path_metadata_or_documentation_edits": [
+    {
+      "original": "README.md",
+      "organized": "README.md",
+      "original_sha256": "3d04a219913578b36c91997c9e09411f7083279ca43141d302cb787a478dc0c4",
+      "organized_sha256": "e0f736ea971043483db84824747f45866026f0c15449d54224559a056c7fc4b6"
+    },
+    {
+      "original": ".gitignore",
+      "organized": ".gitignore",
+      "original_sha256": "7c1b9cfc88c96a4feddadf3d6a81c9143dfbc9f72f1c7e177446c7595cd240eb",
+      "organized_sha256": "50647396fdefb335a24dcf68bf68026994dd7b3eb633c06a7e1d6e01d9ff4851"
+    },
+    {
+      "original": "deployment_artifacts/checkpoint_reference.txt",
+      "organized": "deployment_artifacts/checkpoint_reference.txt",
+      "original_sha256": "2191cb48ec656b1d185469d8870bc0366e0b4fc239371314d170d0c6b8e9dcaa",
+      "organized_sha256": "8804edd27598fea6218a41778743d3f80dc056b955966730ad962449b603c5de"
+    },
+    {
+      "original": "backend/RESEARCH.md",
+      "organized": "backend/RESEARCH.md",
+      "original_sha256": "2c3d907da3cc4a4924d66cf453d6c9a234e0fd723bcdf561df367b84fda01706",
+      "organized_sha256": "e1b6ab1325a3ddec7fd7928b14d91817c3969cc33389631a99aac70ce02ae0c8"
+    },
+    {
+      "original": "notebooks/notebooks/06_multiclass_final_experiments.ipynb",
+      "organized": "notebooks/06_multiclass_final_experiments.ipynb",
+      "original_sha256": "07ab542a3709b9f21045f5b203ad3843591a150f3a57eb41fbfa20ce3bcc9e89",
+      "organized_sha256": "c9ce67edec52959ed2e3e6690fd3e8d0a8812aae5c2a172b829764e7049a8f19"
+    },
+    {
+      "original": "notebooks/notebooks/02_clean_dataset.ipynb",
+      "organized": "notebooks/02_clean_dataset.ipynb",
+      "original_sha256": "1b6faa6b6da4efb9edd5a52e362e720f2cf445404010b466ee6f0f1b56f36710",
+      "organized_sha256": "5f78f5df9709a2b753a429bf75ce5066c5b73d3b1f65e61ee14cc39826506c32"
+    },
+    {
+      "original": "notebooks/notebooks/08_final_phase_xai_robustness.ipynb",
+      "organized": "notebooks/08_final_phase_xai_robustness.ipynb",
+      "original_sha256": "cd08f300310c1ba7aa4c863e6e65165ae7eafb44f01596bbd11e197a82f43d16",
+      "organized_sha256": "c6f5fcccff64bf90ea31704d80de42fea460e14500dacafcfb2ea1bf2f138085"
+    },
+    {
+      "original": "notebooks/EVGuard_Notebook_13/13_temporal_transformer_improvement.ipynb",
+      "organized": "notebooks/EVGuard_Notebook_13/13_temporal_transformer_improvement.ipynb",
+      "original_sha256": "f16a5428a6d8b6d0f083c5a0d7034950905129d2af2b48a08312565e597ff710",
+      "organized_sha256": "c41e8f738697f5648e144be92e46af00fc84462d80fdbdc4fdceb48d1525b1c8"
+    },
+    {
+      "original": "notebooks/EVGuard_13B/13B_window_comparison.ipynb",
+      "organized": "notebooks/EVGuard_13B/13B_window_comparison.ipynb",
+      "original_sha256": "bcbea2bf40be51864bb291cf1a09d630ee035c6ab99f6a0edc53c176196d20a6",
+      "organized_sha256": "70e6763d55a543d0635bc3dd4da3314123ec108c7b3c202bd70de841ad1331ab"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/12_reviewer_requested_experiments.ipynb",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/12_reviewer_requested_experiments.ipynb",
+      "original_sha256": "9ac582f1b28858ba81807be8864cfb64d6075f97f270ab3f76d05cd4c78cd45a",
+      "organized_sha256": "2604962e9d9e2b88105175e186975e4731e00f1d09ae4af87a83c7c0a127e4d3"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/README.md",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/README.md",
+      "original_sha256": "a89aadea9f6a97ad3ac2b2a2b8b1b7232ccfedc5f136547c78021f9d9a8c4f11",
+      "organized_sha256": "dddc70a3e86f32e8c7d4f7adf03bb74ff4e9a7471420e31bea3bf60c6ad90284"
+    },
+    {
+      "original": "frontend/scripts/generate_research.py",
+      "organized": "frontend/scripts/generate_research.py",
+      "original_sha256": "95f8327363d55e95cda481d38668429ce2e2996a90eb5046cac583e0299c9966",
+      "organized_sha256": "d3867b4827cfa5d5c928dca195b3a7d2072c3edfb414fa074fbb98fe9412c224"
+    },
+    {
+      "original": "frontend/src/data/research.json",
+      "organized": "frontend/src/data/research.json",
+      "original_sha256": "b8fc0bfba578155736e6c662f05b8370d512a56b89c80e58ed31996ba5e4f150",
+      "organized_sha256": "5b7b247a2e4ae4552c413920ff2d1670e20363adb5db630aa8550da78ff30cca"
+    },
+    {
+      "original": "frontend/src/components/research/comparative-benchmarking.tsx",
+      "organized": "frontend/src/components/research/comparative-benchmarking.tsx",
+      "original_sha256": "93a82d26a258c0bb12f3b3930ece7ee4478cdc896a020fb44f242568da949e73",
+      "organized_sha256": "336b143d3d3a1a7e64914ae786a969d8e910b1e87d4122190353248916379922"
+    },
+    {
+      "original": "backend/app/research/evidence.py",
+      "organized": "backend/app/research/evidence.py",
+      "original_sha256": "fb2065a3c6633617b41bfc95e27ed71cd7d939d3b9f83a04f92761836b9e07a1",
+      "organized_sha256": "cc28867a91de620a3486eb844248bd433d9f0ec1f9db805604602e32a0504fe4"
+    },
+    {
+      "original": "backend/app/core/config.py",
+      "organized": "backend/app/core/config.py",
+      "original_sha256": "31c52da10e782504a2e738114f42236870656d16f949a069295ab18379c376bb",
+      "organized_sha256": "e602ac2086d5034ac38c05dcdf6464f7b41fa0516b0690174e09712f2a5db770"
+    }
+  ],
+  "removed_files": {
+    "models/transformer_33_strict_best.pt": "Bit-identical copy of notebooks/results/transformer_33_strict_best.pt; Notebook 08 now uses the single canonical checkpoint.",
+    "backend/evguard_inference.egg-info/PKG-INFO": "Regenerated packaging metadata",
+    "backend/evguard_inference.egg-info/dependency_links.txt": "Regenerated packaging metadata",
+    "backend/evguard_inference.egg-info/SOURCES.txt": "Regenerated packaging metadata",
+    "backend/evguard_inference.egg-info/top_level.txt": "Regenerated packaging metadata",
+    "backend/evguard_inference.egg-info/requires.txt": "Regenerated packaging metadata",
+    "frontend/tsconfig.tsbuildinfo": "Regenerated TypeScript build cache"
+  },
+  "relocations": [
+    {
+      "original": "FINAL_RESEARCH_INTEGRATION_REPORT.md",
+      "organized": "docs/history/FINAL_RESEARCH_INTEGRATION_REPORT.md"
+    },
+    {
+      "original": "integrity-after.json",
+      "organized": "verification/history/integrity-after.json"
+    },
+    {
+      "original": "integrity-before.json",
+      "organized": "verification/history/integrity-before.json"
+    },
+    {
+      "original": "FINAL_PHASE_INTEGRATION_REPORT.md",
+      "organized": "docs/history/FINAL_PHASE_INTEGRATION_REPORT.md"
+    },
+    {
+      "original": "verification/internal-environment.json",
+      "organized": "verification/history/internal-environment.json"
+    },
+    {
+      "original": "verification/internal-api-audit.json",
+      "organized": "verification/history/internal-api-audit.json"
+    },
+    {
+      "original": "verification/transformer-focus-before.json",
+      "organized": "verification/history/transformer-focus-before.json"
+    },
+    {
+      "original": "verification/internal-ignore-checks.json",
+      "organized": "verification/history/internal-ignore-checks.json"
+    },
+    {
+      "original": "verification/internal-numerical-diagnostic.json",
+      "organized": "verification/history/internal-numerical-diagnostic.json"
+    },
+    {
+      "original": "verification/final-research-catalog.json",
+      "organized": "verification/history/final-research-catalog.json"
+    },
+    {
+      "original": "verification/cicev2025-internal-before.json",
+      "organized": "verification/history/cicev2025-internal-before.json"
+    },
+    {
+      "original": "verification/cicev2025-internal-after.json",
+      "organized": "verification/history/cicev2025-internal-after.json"
+    },
+    {
+      "original": "verification/final-research-numerics.json",
+      "organized": "verification/history/final-research-numerics.json"
+    },
+    {
+      "original": "verification/final-research-before.json",
+      "organized": "verification/history/final-research-before.json"
+    },
+    {
+      "original": "verification/internal-route-smoke.json",
+      "organized": "verification/history/internal-route-smoke.json"
+    },
+    {
+      "original": "verification/release-audit.json",
+      "organized": "verification/history/release-audit.json"
+    },
+    {
+      "original": "verification/final-research-after.json",
+      "organized": "verification/history/final-research-after.json"
+    },
+    {
+      "original": "verification/final-research-health.json",
+      "organized": "verification/history/final-research-health.json"
+    },
+    {
+      "original": "notebooks/notebooks/07_multiclass_80_20_comparison.ipynb",
+      "organized": "notebooks/07_multiclass_80_20_comparison.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/01_dataset_audit.ipynb",
+      "organized": "notebooks/01_dataset_audit.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/09_model_comparison_and_novelty.ipynb",
+      "organized": "notebooks/09_model_comparison_and_novelty.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/10_rigorous_transformer_evaluation.ipynb",
+      "organized": "notebooks/10_rigorous_transformer_evaluation.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/04_final_model_analysis.ipynb",
+      "organized": "notebooks/04_final_model_analysis.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/05_dashboard_preparation.ipynb",
+      "organized": "notebooks/05_dashboard_preparation.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/11_cross_dataset_evaluation.ipynb",
+      "organized": "notebooks/11_cross_dataset_evaluation.ipynb"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/y_test_4class_windows.npy",
+      "organized": "data/cleaned/multiclass_windows/y_test_4class_windows.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/X_train_4class_windows.npy",
+      "organized": "data/cleaned/multiclass_windows/X_train_4class_windows.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/X_val_4class_windows.npy",
+      "organized": "data/cleaned/multiclass_windows/X_val_4class_windows.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/test_window_runs.npy",
+      "organized": "data/cleaned/multiclass_windows/test_window_runs.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/multiclass_window_metadata.csv",
+      "organized": "data/cleaned/multiclass_windows/multiclass_window_metadata.csv"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/X_test_4class_windows.npy",
+      "organized": "data/cleaned/multiclass_windows/X_test_4class_windows.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/train_window_runs.npy",
+      "organized": "data/cleaned/multiclass_windows/train_window_runs.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/y_val_4class_windows.npy",
+      "organized": "data/cleaned/multiclass_windows/y_val_4class_windows.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/val_window_runs.npy",
+      "organized": "data/cleaned/multiclass_windows/val_window_runs.npy"
+    },
+    {
+      "original": "notebooks/data/cleaned/multiclass_windows/y_train_4class_windows.npy",
+      "organized": "data/cleaned/multiclass_windows/y_train_4class_windows.npy"
+    },
+    {
+      "original": "notebooks/results/results/transformer_33_strict_FINAL_test_results.json",
+      "organized": "notebooks/results/transformer_33_strict_FINAL_test_results.json"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_strict_history.csv",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_strict_history.csv"
+    },
+    {
+      "original": "notebooks/results/results/transformer_33_strict_history.csv",
+      "organized": "notebooks/results/transformer_33_strict_history.csv"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_FINAL_test_results.json",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_FINAL_test_results.json"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_validation_thresholds.csv",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_validation_thresholds.csv"
+    },
+    {
+      "original": "notebooks/results/results/transformer_33_strict_FINAL_predictions.csv",
+      "organized": "notebooks/results/transformer_33_strict_FINAL_predictions.csv"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_strict_best.pt",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_strict_best.pt"
+    },
+    {
+      "original": "notebooks/results/results/transformer_33_strict_best.pt",
+      "organized": "notebooks/results/transformer_33_strict_best.pt"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_strict_test_predictions.csv",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_strict_test_predictions.csv"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_strict_test_results.json",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_strict_test_results.json"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_selected_threshold.json",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_selected_threshold.json"
+    },
+    {
+      "original": "notebooks/results/results/multiscale_tcn_se_attention_FINAL_predictions.csv",
+      "organized": "notebooks/results/multiscale_tcn_se_attention_FINAL_predictions.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/data/calibration_transcription.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/data/calibration_transcription.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E4_seed_variability.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E4_seed_variability.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E5_Idle-to-Charging.png",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E5_Idle-to-Charging.png"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E6_state_restricted_attack_pool.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E6_state_restricted_attack_pool.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E5_reference_contamination.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E5_reference_contamination.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E5_Charging-to-Idle.png",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E5_Charging-to-Idle.png"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E2_Charging-to-Idle.png",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E2_Charging-to-Idle.png"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E2_budget_medians.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E2_budget_medians.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/historical_combined_20pct.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/historical_combined_20pct.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E1_calibrated_baselines.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E1_calibrated_baselines.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E1_false_positive_rate.png",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E1_false_positive_rate.png"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E2_Idle-to-Charging.png",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E2_Idle-to-Charging.png"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E3_temporal_ablation.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E3_temporal_ablation.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E4_seed42_blocks.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/E4_seed42_blocks.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/reviewer_notebook_results/verified_results.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/reviewer_notebook_results/verified_results.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/development_stress.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/development_stress.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/run.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/run.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/reversed_ig.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/reversed_ig.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/verified.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/verified.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/model_config.json",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/model_config.json"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/row_map.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/row_map.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/4_TT_42.pt",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/4_TT_42.pt"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/results.tex",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/results.tex"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/extra.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/extra.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/stress.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/stress.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/2_TT_42.pt",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/2_TT_42.pt"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/version.txt",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/version.txt"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/audit.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/audit.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/feature_hash.txt",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/feature_hash.txt"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/prepare.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/prepare.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/model.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/model.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/diagnostics.py",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/diagnostics.py"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_99.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_99.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_7.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_7.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_single_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_single_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_123.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_123.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_2024.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_2024.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_2024.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_2024.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_RF_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_RF_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_XGB_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_XGB_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_charging_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_charging_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_MD_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_MD_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_MD_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_MD_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_XGB_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_XGB_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_LR_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_LR_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_LR_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_LR_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_XGB_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_XGB_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_LR_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_LR_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_idle_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_idle_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_extra34_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_extra34_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_99.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_99.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_7.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_7.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_99.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_99.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_single_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_single_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_single_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_single_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_noPE_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_noPE_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_shuffle_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_shuffle_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_idle_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_idle_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_noPE_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_noPE_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_XGB_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_XGB_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_noPE_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_noPE_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_extra34_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_extra34_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_shuffle_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_shuffle_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_LR_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_LR_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_MD_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_MD_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_MD_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_MD_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_shuffle_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_shuffle_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_charging_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_charging_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_99.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_99.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_RF_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_RF_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_7.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_7.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_123.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_123.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_shuffle_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_shuffle_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_7.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_7.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_extra34_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_extra34_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_single_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_single_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_noPE_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_noPE_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_RF_42.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_RF_42.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_123.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_123.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_RF_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_RF_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_extra34_42.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_extra34_42.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_2024.npz",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_2024.npz"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_123.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/4_TT_123.csv"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_2024.csv",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/replication/outputs/2_TT_2024.csv"
+    },
+    {
+      "original": "notebooks/notebooks/06_multiclass_final_experiments.ipynb",
+      "organized": "notebooks/06_multiclass_final_experiments.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/02_clean_dataset.ipynb",
+      "organized": "notebooks/02_clean_dataset.ipynb"
+    },
+    {
+      "original": "notebooks/notebooks/08_final_phase_xai_robustness.ipynb",
+      "organized": "notebooks/08_final_phase_xai_robustness.ipynb"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/12_reviewer_requested_experiments.ipynb",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/12_reviewer_requested_experiments.ipynb"
+    },
+    {
+      "original": "notebooks/EVGuard_Reviewer_Notebook/EVGuard_Reviewer_Notebook/README.md",
+      "organized": "notebooks/EVGuard_Reviewer_Notebook/README.md"
+    }
+  ],
+  "notebooks_preserved": 13,
+  "all_saved_notebook_outputs_unchanged": true,
+  "dashboard_numerical_content_unchanged": true,
+  "new_notebooks_saved_mode_passed": [
+    "12",
+    "13",
+    "13B"
+  ],
+  "frozen_checkpoint_sha256": "f78f79f9d930abeabb02adf97de9282511c8c975ed9f952d02e64995a3d85f76",
+  "notes": [
+    "No retraining performed.",
+    "Original and organized archives contain the same weights and source data.",
+    "Exact floating-point reproduction is environment-dependent; original archive also fails exact-equality test in this Python/PyTorch environment.",
+    "Full frontend build and end-to-end suite not rerun."
+  ]
+}

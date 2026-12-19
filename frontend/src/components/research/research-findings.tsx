@@ -10,12 +10,12 @@ export function ResearchFindings() {
   const protocols = [{ name: "Within-run", accuracy: within.accuracy, f1: within.macro_f1 }, { name: "Strict held-out runs", accuracy: strict.accuracy, f1: strict.macro_f1 }];
   const recalls = research.within.per_class.map((row, i) => ({ name: row.class_name, within: row.recall, strict: research.strict.per_class[i].recall }));
   return <>
-    <ResearchHeading title="Research Findings" description="What changes when an evaluation crosses acquisition-run boundaries?" experimental />
+    <ResearchHeading title="Research Findings" description="Temporal Transformer robustness, cross-run generalization and experimental findings." experimental />
     <div className="operational-stack">
       <FinalResearchFindings />
       <FinalPhaseRobustness />
       <Panel title="Two separate inference capabilities"><div className="research-grid"><div><Badge tone="green">PRODUCTION BINARY</Badge><p className="research-copy">Benign vs DoS · 33 features · strict run-held-out validated. Recorded replay and external 10 × 33 windows use the same frozen production pipeline.</p></div><div><Badge tone="amber">EXPERIMENTAL MULTICLASS</Badge><p className="research-copy">Four known classes · 96 features · external 10 × 96 windows. Strong within-run benchmark, poor strict unseen-run generalization. Not production-ready; not zero-day or unseen-class detection.</p></div></div></Panel>
-      <details className="research-details"><summary>Experimental multiclass Transformer ? protocol and run-diversity evidence</summary><div className="operational-stack">
+      <details className="research-details"><summary>Experimental multiclass Transformer · protocol and run-diversity evidence</summary><div className="operational-stack">
       <Panel title="Evaluation protocol matters" subtitle="Same multiclass Transformer architecture · different evaluation protocols">
         <div className="research-grid"><div><Badge tone="amber">WITHIN-RUN BENCHMARK</Badge><h3 className="research-highlight">{metricPercent(within.accuracy)} accuracy</h3><p className="research-copy">Not unseen-run deployment performance. Within-run chronological 80/20 benchmark: each run is divided into 60% training, 20% validation and final 20% test. Training + validation constitute the first 80%.</p><Metric label="Macro F1" value={metricPercent(within.macro_f1)} /><Source path={research.within.source} /></div><div><Badge tone="red">STRICT RUN-HELD-OUT</Badge><h3 className="research-highlight">{metricPercent(strict.accuracy)} accuracy</h3><p className="research-copy">Unseen acquisition runs. Entire held-out runs evaluate cross-run generalization. This experimental model is not production-ready.</p><Metric label="Macro F1" value={metricPercent(strict.macro_f1)} /><Source path={research.strict.source} /></div></div>
         <ComparisonChart data={protocols} series={[{ key: "accuracy", label: "Accuracy" }, { key: "f1", label: "Macro F1" }]} />

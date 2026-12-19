@@ -12,7 +12,7 @@ export function PredictionTable() {
         <td>#{event.event_sequence}</td><td>{event.run_id}</td>
         <td>{event.window_source_indices[0]}–{event.window_end_source_index}</td>
         <td className="mono" title={String(event.dos_probability)}>{percent(event.dos_probability)}</td>
-        <td><Badge tone={event.prediction_code ? "red" : "green"}>{event.prediction}</Badge></td>
+        <td><Badge tone={event.prediction_code ? "red" : "green"}>{event.prediction_code ? "DoS Detected" : "Benign"}</Badge></td>
         <td>{event.recorded_ground_truth}</td>
       </tr>)}</tbody>
     </table></div>

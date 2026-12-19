@@ -22,11 +22,11 @@ node_modules/
 # Dataset redistribution requires a separate license/provenance review.
 # Keep saved research metrics and notebooks under notebooks/results tracked.
 /data/
-/notebooks/data/
 *.zip
 *.lnk
 
 # Machine-local verification manifests contain absolute paths.
+verification/history/
 integrity-before.json
 integrity-after.json
 verification/final-research-before.json
@@ -37,7 +37,7 @@ verification/final-research-health.json
 *.pt
 *.pth
 *.ckpt
-!notebooks/results/results/transformer_33_strict_best.pt
+!notebooks/results/transformer_33_strict_best.pt
 !notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_transformer.pt
 # Harmonized row-level data is still a dataset, even beneath results/.
 notebooks/results/cross_dataset/harmonized_*.csv
@@ -47,3 +47,8 @@ notebooks/results/cross_dataset/harmonized_*.csv
 credentials*.json
 service-account*.json
 verification/*-before.json
+
+# Standalone research package input copies (local data).
+/notebooks/EVGuard_Notebook_13/controller_B.csv
+/notebooks/EVGuard_13B/controller_B.csv
+/notebooks/EVGuard_Reviewer_Notebook/EVSE-B-HPC-Kernel-Events-Combined.csv

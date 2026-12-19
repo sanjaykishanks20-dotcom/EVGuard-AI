@@ -1,0 +1,33 @@
+\subsection{Reconstruction on a common evaluation interval}\label{newtests}
+We fitted new models to the archived controller B rows with the original 33 columns. These are new calculations on previously inspected data. They test the sensitivity of the findings to a specified selector and a common test interval. They cannot validate the historical choice of 20\% on independent data.
+
+We used the ascending order statistic defined above with a strict exceedance rule. For 20, 49 and 106 calibration windows the respective ranks were 20, 48 and 102. Every fit scored the same final 912 benign windows and the same 217 DoS windows. For shorter prefixes we skipped the gap to row 231. Calibration alone used the second half of each prefix, preserving the comparison with alignment.
+
+\begin{table*}[t]
+\caption{New fits using the same 33 inputs and 230-row reference. Cells show false positives / false negatives at seed 42. C and I denote charging and idle. The distance score uses a separate target fit.}
+\label{calbase}\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Charging-to-Idle}&\multicolumn{3}{c}{Idle-to-Charging}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Model & Fixed & Adaptive & Both & Fixed & Adaptive & Both\\\midrule
+Temporal Transformer &0/0&49/0&26/0&912/0&31/0&44/0\\
+Logistic regression &0/0&30/0&30/0&910/0&37/0&37/0\\
+Random Forest &0/0&56/0&4/0&912/0&23/0&8/0\\
+XGBoost &0/0&0/0&3/0&912/0&0/217&6/0\\
+Mahalanobis &--&44/0&--&--&56/0&--\\\bottomrule
+\end{tabular*}
+\end{table*}
+
+Table~\ref{calbase} shows that the benefit of adapting a cutoff extends to a linear classifier. With alignment and calibration, both tree ensembles raised fewer false alarms than the Transformer in both directions at this seed. XGBoost without alignment missed every attack in Idle-to-Charging after calibration. No calibration score exceeded its cutoff. A low calibration alarm rate alone provides no evidence of attack sensitivity.
+
+We trained the supervised baselines on flattened windows. For the one-class comparison we fitted a mean and Ledoit--Wolf covariance to the first 115 target rows and averaged the squared Mahalanobis distances over each window. The second block set its cutoff. This comparison asks how far local benign data alone can go after source scaling.
+
+\paragraph{Reference length and seed variation.}
+At 5, 10 and 20\%, the median false-alarm counts across five seeds for threshold calibration alone were 119, 71 and 23 in Charging-to-Idle and 62, 71 and 33 in Idle-to-Charging. With alignment they were 245, 96 and 26, and 81, 29 and 39, respectively. Both variants detected every attack window. The longer reference did not consistently help on the charging background. Supplementary Tables~S6--S7 show seed ranges and moving-block resamples.
+
+\paragraph{Temporal order and operating state.}
+Shuffling the ten rows or removing positional encoding preserved the fixed decisions at seed 42. Using the final row alone introduced 768 false alarms and one miss in Charging-to-Idle. Multiple observations helped there, but this comparison provides little evidence that their order was essential. The fixed Idle-to-Charging detector flagged all 912 benign windows even when trained with idle attacks alone. A correlation between charging and attacks during training is therefore insufficient to explain the failure (Supplementary Tables~S9--S10).
+
+\paragraph{Trust in the reference.}
+Replacing 12 of 115 calibration rows with recorded development attack measurements raised the combined cutoff from 1.47 to 6.57 in Charging-to-Idle. The tested floods still triggered alarms. This result cannot establish sensitivity to lower-rate attacks (Supplementary Table~S8).

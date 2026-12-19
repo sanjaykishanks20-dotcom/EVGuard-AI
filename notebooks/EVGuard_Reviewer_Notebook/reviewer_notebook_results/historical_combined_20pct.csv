@@ -1,0 +1,3 @@
+protocol,test_windows,accuracy,balanced_accuracy,f1,fpr,fnr,roc_auc
+Original,1129,0.9734,0.9836,0.9353,0.0329,0.0,1.0
+Benign_Reversed,1129,0.961,0.9759,0.9079,0.0482,0.0,0.9999

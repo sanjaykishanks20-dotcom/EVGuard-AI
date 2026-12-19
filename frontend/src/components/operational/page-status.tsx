@@ -6,7 +6,7 @@ export function PageStatus({ title, description }: { title: string; description:
   const { replay, backend, socket, dismissError } = useMonitor();
   return <>
     <div className="page-heading">
-      <div><p className="eyebrow">OPERATIONS / DATASET REPLAY</p><h1>{title}</h1><p>{description}</p></div>
+      <div><p className="eyebrow">OPERATIONS / DATASET REPLAY</p><span className="sr-only">{title}</span><p>{description}</p></div>
       <Badge tone="amber">DATASET REPLAY</Badge>
     </div>
     {backend === "unavailable" && <div role="alert" className="error-banner">Backend unavailable. Any retained events are last known data.</div>}

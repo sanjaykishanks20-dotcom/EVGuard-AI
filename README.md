@@ -52,11 +52,16 @@ backend/tests/               Contract, API, replay, XAI and evidence tests
 frontend/src/                Dashboard, clients and runtime response validation
 frontend/tests/              Real-API integration and client tests
 deployment_artifacts/       Saved production configuration and preprocessing
-notebooks/notebooks/         Completed research notebooks (read-only evidence)
+notebooks/                   Notebooks 01–11 and saved research evidence
+notebooks/EVGuard_Reviewer_Notebook/  Notebook 12 and supporting files
+notebooks/EVGuard_Notebook_13/        Notebook 13 and supporting files
+notebooks/EVGuard_13B/                Notebook 13B and supporting files
 notebooks/results/           Saved metrics, plots and required checkpoints
 data/                       Local datasets (excluded from version control)
 scripts/                    Integrity, numerical and release audit utilities
-verification/               Verification records
+verification/               Current layout checks and historical verification records
+docs/history/               Original integration reports
+notebooks/README.md          Notebook index and execution instructions
 ```
 
 ## Installation and required local artifacts
@@ -82,15 +87,15 @@ Set-Location ..
 These are setup instructions; no clean-environment reinstall was performed during
 the latest verification. Existing workspaces can retain their verified environment.
 The current workspace uses an outer `.venv`; exact commands for it are in the
-[integration report](FINAL_RESEARCH_INTEGRATION_REPORT.md).
+[integration report](docs/history/FINAL_RESEARCH_INTEGRATION_REPORT.md).
 
 Before startup, restore authorized copies of the required local artifacts to the
 original paths. At minimum the full app needs:
 
 - `deployment_artifacts/model_config.json`, `training_medians.csv`,
   `standard_scaler.joblib`, and `verification.json`.
-- `notebooks/results/results/transformer_33_strict_best.pt` and its saved reference
-  prediction CSV. The duplicate under `models/` is not the runtime load path.
+- `notebooks/results/transformer_33_strict_best.pt` and its saved reference
+  prediction CSV. The redundant byte-identical checkpoint copy has been removed.
 - `data/cleaned/binary_dos_benign_with_runs.csv` for recorded replay.
 - `notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_transformer.pt`, saved
   features/preprocessing/predictions, and
@@ -211,7 +216,7 @@ Pop-Location
 
 `npm test` exercises real APIs, replay and HTML routes; it is not a browser visual
 test. Latest results and exact protected-file hashes are documented in the
-[integration report](FINAL_RESEARCH_INTEGRATION_REPORT.md).
+[integration report](docs/history/FINAL_RESEARCH_INTEGRATION_REPORT.md).
 
 Two strict backend numerical gates remain unresolved. Differences are consistent
 with float32 execution/batching effects; all 1,359 held-out classes still match.

@@ -1,1 +1,1 @@
-c:\Users\Meghana H U\OneDrive\Documents\EVSE_Cybersecurity_Project\notebooks\results\results\transformer_33_strict_best.pt
+notebooks/results/transformer_33_strict_best.pt

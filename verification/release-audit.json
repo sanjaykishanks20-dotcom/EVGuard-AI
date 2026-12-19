@@ -1,5 +1,5 @@
 {
-  "scanned_text_files": 195,
+  "scanned_text_files": 227,
   "credential_candidates": [],
   "files_at_least_10_mib": [
     {
@@ -15,7 +15,7 @@
       "bytes": 16142626
     },
     {
-      "path": "notebooks/data/cleaned/multiclass_windows/X_train_4class_windows.npy",
+      "path": "data/cleaned/multiclass_windows/X_train_4class_windows.npy",
       "bytes": 13751168
     },
     {
@@ -25,124 +25,143 @@
   ],
   "checkpoints": [
     {
-      "path": "models/transformer_33_strict_best.pt",
-      "bytes": 314149
+      "path": "notebooks/results/transformer_34_best.pt",
+      "bytes": 290544
     },
     {
       "path": "notebooks/results/cnn_lstm_34_best.pt",
       "bytes": 218193
     },
     {
-      "path": "notebooks/results/cnn_only_4class_best.pt",
-      "bytes": 142073
-    },
-    {
-      "path": "notebooks/results/cnn_only_attention_34_best.pt",
-      "bytes": 85109
-    },
-    {
-      "path": "notebooks/results/cnn_only_mean_34_best.pt",
-      "bytes": 84071
-    },
-    {
-      "path": "notebooks/results/cnn_transformer_20features_best.pt",
-      "bytes": 402532
-    },
-    {
-      "path": "notebooks/results/cnn_transformer_30features_best.pt",
-      "bytes": 405092
-    },
-    {
       "path": "notebooks/results/cnn_transformer_40features_best.pt",
       "bytes": 407652
-    },
-    {
-      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_best.pt",
-      "bytes": 432862
-    },
-    {
-      "path": "notebooks/results/cnn_transformer_no_attention_4class_best.pt",
-      "bytes": 422639
-    },
-    {
-      "path": "notebooks/results/lstm_only_34_best.pt",
-      "bytes": 105805
     },
     {
       "path": "notebooks/results/multiscale_tcn_se_attention_best.pt",
       "bytes": 344413
     },
     {
-      "path": "notebooks/results/transformer_34_best.pt",
-      "bytes": 290544
+      "path": "notebooks/results/cnn_transformer_30features_best.pt",
+      "bytes": 405092
+    },
+    {
+      "path": "notebooks/results/lstm_only_34_best.pt",
+      "bytes": 105805
+    },
+    {
+      "path": "notebooks/results/multiscale_tcn_se_attention_strict_best.pt",
+      "bytes": 344385
+    },
+    {
+      "path": "notebooks/results/transformer_33_strict_best.pt",
+      "bytes": 314149
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_20features_best.pt",
+      "bytes": 402532
+    },
+    {
+      "path": "notebooks/results/cnn_only_4class_best.pt",
+      "bytes": 142073
     },
     {
       "path": "notebooks/results/transformer_4class_best.pt",
       "bytes": 307964
     },
     {
+      "path": "notebooks/results/cnn_only_mean_34_best.pt",
+      "bytes": 84071
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_no_attention_4class_best.pt",
+      "bytes": 422639
+    },
+    {
+      "path": "notebooks/results/cnn_only_attention_34_best.pt",
+      "bytes": 85109
+    },
+    {
+      "path": "notebooks/results/cnn_transformer_attention_mlp_4class_best.pt",
+      "bytes": 432862
+    },
+    {
       "path": "notebooks/results/multiclass_80_20/FINAL_multiclass_80_20_transformer.pt",
       "bytes": 331261
     },
     {
-      "path": "notebooks/results/results/multiscale_tcn_se_attention_strict_best.pt",
-      "bytes": 344385
+      "path": "notebooks/EVGuard_Reviewer_Notebook/replication/4_TT_42.pt",
+      "bytes": 312127
     },
     {
-      "path": "notebooks/results/results/transformer_33_strict_best.pt",
-      "bytes": 314149
+      "path": "notebooks/EVGuard_Reviewer_Notebook/replication/2_TT_42.pt",
+      "bytes": 312127
     }
   ],
   "notebooks": [
     {
-      "path": "notebooks/notebooks/01_dataset_audit.ipynb",
-      "cells": 32,
-      "output_cells": 32
-    },
-    {
-      "path": "notebooks/notebooks/02_clean_dataset.ipynb",
-      "cells": 300,
-      "output_cells": 295
-    },
-    {
-      "path": "notebooks/notebooks/04_final_model_analysis.ipynb",
-      "cells": 8,
-      "output_cells": 8
-    },
-    {
-      "path": "notebooks/notebooks/05_dashboard_preparation.ipynb",
-      "cells": 28,
-      "output_cells": 28
-    },
-    {
-      "path": "notebooks/notebooks/06_multiclass_final_experiments.ipynb",
-      "cells": 20,
-      "output_cells": 18
-    },
-    {
-      "path": "notebooks/notebooks/07_multiclass_80_20_comparison.ipynb",
+      "path": "notebooks/07_multiclass_80_20_comparison.ipynb",
       "cells": 15,
       "output_cells": 13
     },
     {
-      "path": "notebooks/notebooks/08_final_phase_xai_robustness.ipynb",
-      "cells": 17,
-      "output_cells": 15
+      "path": "notebooks/06_multiclass_final_experiments.ipynb",
+      "cells": 20,
+      "output_cells": 18
     },
     {
-      "path": "notebooks/notebooks/09_model_comparison_and_novelty.ipynb",
+      "path": "notebooks/01_dataset_audit.ipynb",
+      "cells": 32,
+      "output_cells": 32
+    },
+    {
+      "path": "notebooks/09_model_comparison_and_novelty.ipynb",
       "cells": 6,
       "output_cells": 4
     },
     {
-      "path": "notebooks/notebooks/10_rigorous_transformer_evaluation.ipynb",
-      "cells": 13,
-      "output_cells": 11
+      "path": "notebooks/10_rigorous_transformer_evaluation.ipynb",
+      "cells": 26,
+      "output_cells": 23
     },
     {
-      "path": "notebooks/notebooks/11_cross_dataset_evaluation.ipynb",
-      "cells": 1,
-      "output_cells": 0
+      "path": "notebooks/04_final_model_analysis.ipynb",
+      "cells": 8,
+      "output_cells": 8
+    },
+    {
+      "path": "notebooks/05_dashboard_preparation.ipynb",
+      "cells": 28,
+      "output_cells": 28
+    },
+    {
+      "path": "notebooks/11_cross_dataset_evaluation.ipynb",
+      "cells": 7,
+      "output_cells": 6
+    },
+    {
+      "path": "notebooks/02_clean_dataset.ipynb",
+      "cells": 300,
+      "output_cells": 295
+    },
+    {
+      "path": "notebooks/08_final_phase_xai_robustness.ipynb",
+      "cells": 17,
+      "output_cells": 15
+    },
+    {
+      "path": "notebooks/EVGuard_Notebook_13/13_temporal_transformer_improvement.ipynb",
+      "cells": 12,
+      "output_cells": 6
+    },
+    {
+      "path": "notebooks/EVGuard_Reviewer_Notebook/12_reviewer_requested_experiments.ipynb",
+      "cells": 21,
+      "output_cells": 10
+    },
+    {
+      "path": "notebooks/EVGuard_13B/13B_window_comparison.ipynb",
+      "cells": 11,
+      "output_cells": 5
     }
   ],
   "license_files": [],

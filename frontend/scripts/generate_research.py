@@ -10,7 +10,7 @@ from sklearn.metrics import confusion_matrix, precision_recall_curve, roc_curve
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "frontend/src/data/research.json"
 R = "notebooks/results/"
-S = R + "results/"
+S = R
 M = R + "multiclass_80_20/"
 
 
@@ -92,7 +92,7 @@ def generate():
     assert dataset.groupby("run_id").target.nunique().max() == 1
     diversity = [dict(name=name, runs=int(counts[i])) for i, name in enumerate(strict["classes"])]
 
-    notebook_path = "notebooks/notebooks/02_clean_dataset.ipynb"
+    notebook_path = "notebooks/02_clean_dataset.ipynb"
     notebook = js(notebook_path)
     cell = notebook["cells"][117]
     output = "\n".join("".join(item.get("text", [])) for item in cell.get("outputs", []))

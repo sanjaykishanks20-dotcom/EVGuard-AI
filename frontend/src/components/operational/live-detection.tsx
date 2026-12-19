@@ -23,6 +23,6 @@ export function LiveDetection() {
       <div className="main-column"><PredictionChart /><ReplayProgress /><PredictionTable /></div>
       <div className="side-column"><ReplayControls /><SeekControl /></div>
     </div>
-    </> : <><div className="page-heading"><div><p className="eyebrow">EXTERNAL TELEMETRY / {mode === 1 ? "PRODUCTION BINARY" : "EXPERIMENTAL RESEARCH"}</p><h1>Live Detection</h1><p>{modes[mode]}. Any existing dataset replay continues independently; use Dataset Replay controls to pause it.</p></div></div><ExternalWindow key={mode} experimental={mode === 2} /></>}
+    </> : <><div className="page-heading"><div><p className="eyebrow">EXTERNAL TELEMETRY / {mode === 1 ? "PRODUCTION BINARY" : "EXPERIMENTAL RESEARCH"}</p><p>{modes[mode]}. Any existing dataset replay continues independently; use Dataset Replay controls to pause it.</p></div></div><ExternalWindow key={mode} experimental={mode === 2} /></>}
   </>;
 }

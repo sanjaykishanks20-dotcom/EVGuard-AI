@@ -1,0 +1,5 @@
+source,model,seed,best_epoch,budget,aligned,adaptive,cutoff,cal_n,cal_fp,fp,fn,auc,missed_6,missed_7,missed_10,missed_12
+2,shuffle,42,100,230,0,0,0.0,106,0,0,0,1.0,0,0,0,0
+2,shuffle,42,100,230,0,1,-5.815327167510986,106,4,58,0,1.0,0,0,0,0
+2,shuffle,42,100,230,1,0,0.0,106,11,95,0,1.0,0,0,0,0
+2,shuffle,42,100,230,1,1,0.8641102313995361,106,4,43,0,1.0,0,0,0,0

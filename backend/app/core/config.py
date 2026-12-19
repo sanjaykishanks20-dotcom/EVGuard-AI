@@ -41,11 +41,11 @@ class ArtifactPaths:
 
     @property
     def checkpoint(self):
-        return self.root / "notebooks/results/results/transformer_33_strict_best.pt"
+        return self.root / "notebooks/results/transformer_33_strict_best.pt"
 
     @property
     def predictions(self):
-        return self.root / "notebooks/results/results/transformer_33_strict_FINAL_predictions.csv"
+        return self.root / "notebooks/results/transformer_33_strict_FINAL_predictions.csv"
 
     @property
     def dataset(self):

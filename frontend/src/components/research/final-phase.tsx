@@ -22,7 +22,7 @@ function Status({ error, retry }: { error?: string; retry: () => void }) {
   return error ? <div role="alert" className="error-banner">{error}<div className="buttons"><button onClick={retry}>Retry research results</button></div></div>
     : <p role="status" className="notice">Loading final-phase research results…</p>;
 }
-const tooltipStyle = { background: "#14232e", border: "1px solid #304451" };
+const tooltipStyle = { background: "var(--panel)", border: "1px solid var(--line)" };
 
 function Heatmap({ path, scope }: { path: string; scope: string }) {
   const [failed, setFailed] = useState(false);
@@ -49,11 +49,11 @@ export function IntegratedGradients() {
       <p className="research-copy">Method: {data.metadata.method}. Input: {data.metadata.window_size} observations × {data.metadata.features} features. Output explained: {data.metadata.output}. Baseline: {data.metadata.baseline}.</p>
       <h3 className="research-subheading">Top 10 {scope === "global" ? "global DoS" : "local"} feature attributions</h3>
       <div className="table-wrap"><div className="final-phase-attribution"><ResponsiveContainer width="100%" height="100%"><BarChart data={data.ranking.slice(0, 10)} layout="vertical" margin={{ left: 5, right: 30, top: 10, bottom: 30 }}>
-        <CartesianGrid stroke="#263944" horizontal={false} />
-        <XAxis type="number" stroke="#93a9b8" fontSize={11} label={{ value: "Mean absolute attribution (DoS logit)", position: "insideBottom", offset: -18, fill: "#93a9b8" }} />
-        <YAxis type="category" dataKey="feature" width={200} interval={0} stroke="#93a9b8" fontSize={11} label={{ value: "Feature", angle: -90, position: "insideLeft", fill: "#93a9b8" }} />
+        <CartesianGrid stroke="var(--line)" horizontal={false} />
+        <XAxis type="number" stroke="var(--muted)" fontSize={12} label={{ value: "Mean absolute attribution (DoS logit)", position: "insideBottom", offset: -18, fill: "var(--muted)" }} />
+        <YAxis type="category" dataKey="feature" width={200} interval={0} stroke="var(--muted)" fontSize={12} label={{ value: "Feature", angle: -90, position: "insideLeft", fill: "var(--muted)" }} />
         <Tooltip contentStyle={tooltipStyle} formatter={value => Number(value).toFixed(6)} /><Legend verticalAlign="top" />
-        <Bar dataKey="importance" name="Mean absolute IG attribution" fill="#48dbc0" isAnimationActive={false} />
+        <Bar dataKey="importance" name="Mean absolute IG attribution" fill="var(--blue)" isAnimationActive={false} />
       </BarChart></ResponsiveContainer></div></div>
       <h3 className="research-subheading">Temporal attribution heatmap</h3>
       <Heatmap key={scope} path={data.heatmap_path} scope={scope} />
@@ -71,12 +71,12 @@ function RobustnessChart({ data, metric }: { data: Robustness; metric: "accuracy
   const points = errors ? data.fgsm.map(row => ({ magnitude: row.epsilon, first: row.fpr, second: row.fnr })) : magnitudes.map(magnitude => ({ magnitude,
     first: data.gaussian.find(row => row.sigma === magnitude)?.[metric], second: data.fgsm.find(row => row.epsilon === magnitude)?.[metric] }));
   return <div className="research-chart"><ResponsiveContainer width="100%" height="100%"><LineChart data={points} margin={{ left: 25, right: 20, top: 15, bottom: 35 }}>
-    <CartesianGrid stroke="#263944" strokeDasharray="3 5" />
-    <XAxis dataKey="magnitude" type="number" domain={[0, "dataMax"]} stroke="#93a9b8" fontSize={11} label={{ value: errors ? "FGSM ε" : "Perturbation magnitude (Gaussian σ / FGSM ε)", position: "insideBottom", offset: -20, fill: "#93a9b8" }} />
-    <YAxis domain={[0, 1]} stroke="#93a9b8" fontSize={11} tickFormatter={v => `${Math.round(v * 100)}%`} label={{ value: errors ? "Error rate" : metric === "f1" ? "F1" : "Accuracy", angle: -90, position: "insideLeft", offset: -15, fill: "#93a9b8" }} />
+    <CartesianGrid stroke="var(--line)" strokeDasharray="3 5" />
+    <XAxis dataKey="magnitude" type="number" domain={[0, "dataMax"]} stroke="var(--muted)" fontSize={12} label={{ value: errors ? "FGSM ε" : "Magnitude (Gaussian σ / FGSM ε)", position: "insideBottom", offset: -20, fill: "var(--muted)" }} />
+    <YAxis domain={[0, 1]} stroke="var(--muted)" fontSize={12} tickFormatter={v => `${Math.round(v * 100)}%`} label={{ value: errors ? "Error rate" : metric === "f1" ? "F1" : "Accuracy", angle: -90, position: "insideLeft", offset: -15, fill: "var(--muted)" }} />
     <Tooltip contentStyle={tooltipStyle} formatter={value => metricPercent(Number(value))} labelFormatter={value => `Magnitude: ${value}`} /><Legend verticalAlign="top" />
-    <Line dataKey="first" name={errors ? "FPR" : "Gaussian σ"} stroke="#48dbc0" connectNulls isAnimationActive={false} />
-    <Line dataKey="second" name={errors ? "FNR" : "FGSM ε"} stroke="#ee8ca1" isAnimationActive={false} />
+    <Line dataKey="first" name={errors ? "FPR" : "Gaussian σ"} stroke="var(--blue)" connectNulls isAnimationActive={false} />
+    <Line dataKey="second" name={errors ? "FNR" : "FGSM ε"} stroke="var(--red)" isAnimationActive={false} />
   </LineChart></ResponsiveContainer></div>;
 }
 

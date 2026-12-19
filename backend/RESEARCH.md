@@ -43,7 +43,7 @@ data/cleaned/multiclass_4class_raw_clean.csv
 ```
 
 Architecture/preprocessing references are code cells 9 and 7 (zero-based) of
-`notebooks/notebooks/notebooks/notebooks/07_multiclass_80_20_comparison.ipynb`.
+`notebooks/07_multiclass_80_20_comparison.ipynb`.
 The notebook is read, never executed or modified.
 
 Research preprocessing: exact named feature order → numeric coercion → saved

@@ -1,0 +1,5 @@
+source,direction,variant,seed,features,window,parameters,best_epoch,rule,cutoff,fp,fn,fpr,fnr,accuracy,balanced_accuracy,f1,auc
+2,Charging to idle,XGB,123,33,10,,0,Fixed,0.0,0,0,0.0,0.0,1.0,1.0,1.0,1.0
+2,Charging to idle,XGB,123,33,10,,0,Adaptive,-6.642117500305176,0,0,0.0,0.0,1.0,1.0,1.0,1.0
+2,Charging to idle,XGB,123,33,10,,0,Aligned,0.0,212,0,0.2324561403508772,0.0,0.812223206377325,0.8837719298245614,0.6718266253869969,1.0
+2,Charging to idle,XGB,123,33,10,,0,Both,6.027454853057861,3,0,0.003289473684210526,0.0,0.9973427812223207,0.9983552631578947,0.9931350114416476,1.0

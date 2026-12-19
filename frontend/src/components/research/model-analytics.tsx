@@ -25,12 +25,11 @@ export function ModelAnalytics() {
       </Panel>
       <EvidenceExplorer />
       <Panel title="Explainability and adversarial robustness" subtitle="Original operational checkpoint only">
-        <p className="research-copy"><Link className="button" href="/explainable-ai">Operational occlusion & Integrated Gradients</Link> <Link className="button" href="/research-findings">Gaussian & FGSM robustness</Link></p>
+        <p className="transformer-links"><Link className="button" href="/explainable-ai">Operational occlusion & Integrated Gradients</Link> <Link className="button" href="/research-findings">Gaussian & FGSM robustness</Link></p>
         <p className="notice">Attributions indicate model influence, not physical causation. Standardized-input stress tests do not demonstrate physically realizable attacks or detection of adversarial examples.</p>
       </Panel>
       <details className="research-details"><summary>Saved operational ROC and precision–recall curves</summary><div className="research-grid"><Panel title="Temporal Transformer ROC"><CurveChart points={research.curves.roc} xLabel="False positive rate" yLabel="True positive rate" /></Panel><Panel title="Temporal Transformer precision–recall"><CurveChart points={research.curves.pr} xLabel="Recall" yLabel="Precision" /></Panel></div><Source path={research.curves.source} detail="Reconstructed from saved labels and probabilities; no threshold selection." /></details>
       <p className="caption">Supporting evidence: <Link href="/comparative-benchmarking">Comparative Benchmarking</Link> contains traditional ML and alternative-architecture comparisons. These models are not operational choices.</p>
-      <details className="research-details"><summary>Research source integrity</summary>{research.sources.map(source => <p className="caption source-note" key={source.path}><code>{source.path}</code><br /><code>{source.sha256}</code></p>)}</details>
     </div>
   </>;
 }
